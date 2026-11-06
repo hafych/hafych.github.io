@@ -6,9 +6,9 @@ permalink: /
 
 # HAFYCH Legal Documents
 
-**Privacy Policy and Technical Schedule: Version 1.7 — Last Updated and Effective: 21 October 2026**
+**Privacy Policy and Technical Schedule: Version 1.8 — Last Updated and Effective: 6 November 2026**
 
-**Terms of Use: Version 1.4 — Last Updated and Effective: 29 July 2026**
+**Terms of Use: Version 1.5 — Last Updated and Effective: 6 November 2026**
 
 These public documents apply to AllPDF, Writer Studio, and other HAFYCH Apps
 as stated in the text. They distinguish Consumer rights from additional
@@ -17,6 +17,7 @@ Business User terms. Mandatory rights under applicable law are not excluded.
 [AllPDF product and privacy page](/allpdf/) ·
 [Русская версия страницы AllPDF](/allpdf/ru/) ·
 [Writer Studio product page](/writer-studio/) ·
+[Delete your HAFYCH account or request data deletion](/account-deletion/) ·
 [Business-to-Business Data Processing Addendum](/dpa/) ·
 [Privacy Policy](#privacy-policy) ·
 [Terms of Use](#terms-of-use)
@@ -27,7 +28,7 @@ Business User terms. Mandatory rights under applicable law are not excluded.
 
 # TERMS OF USE AND END USER LICENSE AGREEMENT
 
-*Last Updated: 29 July 2026  |  Effective Date: 29 July 2026*
+*Version 1.5 — Last Updated: 6 November 2026  |  Effective Date: 6 November 2026*
 
 > **IMPORTANT: THE APPS ARE FOR PERSONS AGED 18 OR OLDER. THESE TERMS APPLY TO BOTH CONSUMERS AND BUSINESS USERS. SPECIAL BUSINESS-ONLY PROVISIONS APPLY WHEN AN APP IS USED FOR TRADE, BUSINESS, CRAFT, PROFESSION, ORGANIZATIONAL, INSTITUTIONAL, OR OTHER NON-CONSUMER PURPOSES. MANDATORY CONSUMER RIGHTS ARE NOT EXCLUDED.**
 
@@ -51,7 +52,7 @@ The Apps are provided by Nazarii Hafych, a natural person and independent softwa
 
 **General, support, privacy, security, billing, and legal email:** nazariihafych@gmail.com
 
-**Website:** https://hafych.github.io/
+**Website:** https://hafych.com/
 
 The public contact address is provided for identification and public contact purposes. It is not represented as a guaranteed postal service address. Unless mandatory law requires a different method, formal notices to HAFYCH must be sent electronically to the email above with the subject line “LEGAL NOTICE” or “PRIVACY REQUEST,” as applicable.
 
@@ -77,7 +78,7 @@ These Terms apply to all Apps unless App-specific terms expressly override a pro
 
 ### 3.1 Age and Legal Capacity
 
-You must be at least 18 years old and have legal capacity to enter into these Terms. HAFYCH does not operate a user-account system, does not ask for a date of birth as part of account registration, and does not independently verify age. The absence of technical age verification does not authorize use by a person under 18.
+You must be at least 18 years old and have legal capacity to enter into these Terms. Supported Android versions offer an optional HAFYCH account through Google sign-in and Firebase Authentication. HAFYCH does not ask for a date of birth during this sign-in and does not independently verify age. The absence of technical age verification does not authorize use by a person under 18.
 
 ### 3.2 Acting for an Organization
 
@@ -91,7 +92,7 @@ You consent to electronic contracting, electronic notices, and electronic record
 
 Separate acceptance of Section 18.7 may be evidenced by a signed electronic or paper document, a separately presented electronic checkbox or acceptance control, an order form, a platform workflow, correspondence from an authorized corporate email address, or another reliable electronic record. The acceptance record may identify the Business User, its authorized representative, the representative’s authority or position, the App or entitlement, the Terms version, the Section 18.7 version, and the date and time of acceptance.
 
-HAFYCH does not promise that every general acceptance event will be stored on a HAFYCH server because HAFYCH does not operate its own user-account backend. That architectural limitation does not waive the separate acceptance requirement for Section 18.7 or prevent the parties from proving acceptance through another reliable record.
+HAFYCH does not promise that every general acceptance event will be stored on a HAFYCH server; the Firebase account service is not a record of every Terms-acceptance event. That limitation does not waive the separate acceptance requirement for Section 18.7 or prevent the parties from proving acceptance through another reliable record.
 
 ### 3.4 Consumer and Business Classification
 
@@ -181,7 +182,7 @@ You retain any rights you lawfully hold in User Content. You grant HAFYCH only t
 
 ### 6.2 User Content and HAFYCH Service Boundary
 
-HAFYCH does not currently offer a HAFYCH account or content-storage service for ordinary User Content. Depending on the requested feature and platform, User Content may be handled by the App, the operating system, a user-selected Third-Party Service, or HAFYCH support when the user sends it for support. HAFYCH can access, retrieve, restore, or delete only content that it actually receives or controls.
+HAFYCH offers an optional account in supported Android versions, using Firebase Authentication and Google sign-in. It does not offer a HAFYCH content-storage service for ordinary User Content. Depending on the requested feature and platform, User Content may be handled by the App, the operating system, a user-selected Third-Party Service, or HAFYCH support when the user sends it for support. HAFYCH can access, retrieve, restore, or delete only content that it actually receives or controls.
 
 ### 6.3 Google Drive, Dropbox, and Other User-Selected Storage
 
@@ -563,7 +564,7 @@ The controlling language is English. A translation may be provided for convenien
 
 For an App obtained through Google Play or Managed Google Play, the agreement is between you and HAFYCH, not Google, except to the extent Google’s mandatory terms state otherwise. Google may distribute the App, process payments, manage subscriptions, restore purchases, or enforce platform rules. HAFYCH is responsible for the App and App support to the extent stated in these Terms or required by law. You must comply with Google Play terms and may manage subscriptions and refunds through Google’s interfaces.
 
-The Privacy Policy and Current Technical and Privacy Schedule must be read together with the Google Play Data safety section. HAFYCH is responsible for keeping store declarations consistent with the released App and embedded SDKs. Because HAFYCH does not offer a HAFYCH user-account system, an in-App HAFYCH account-deletion function is not currently applicable; requests concerning data HAFYCH or RevenueCat controls may be sent to the contact email.
+The Privacy Policy and Current Technical and Privacy Schedule must be read together with the Google Play Data safety section. HAFYCH is responsible for keeping store declarations consistent with the released App and embedded SDKs. Supported Android versions offer an optional HAFYCH account through Google sign-in and Firebase Authentication. Request deletion of the shared account and associated personal data through [the account-deletion page](/account-deletion/) or the published support email. Requests are handled manually after proportionate ownership verification, as described in Privacy Policy Section 9.1. Account deletion does not delete your Google account, cancel a Google Play subscription, or automatically erase local books or files in your own cloud storage. Subscription cancellation is not required to submit a deletion request.
 
 ### 22.2 Apple Distribution, If Introduced
 
@@ -581,7 +582,7 @@ If an Apple-distributed App fails to conform to a warranty that cannot be discla
 
 **Email:** nazariihafych@gmail.com
 
-**Website:** [https://hafych.github.io/](https://hafych.github.io/)
+**Website:** [https://hafych.com/](https://hafych.com/)
 
 <br>
 
@@ -589,9 +590,9 @@ If an Apple-distributed App fails to conform to a warranty that cannot be discla
 
 # PRIVACY POLICY
 
-*Version 1.7 — Last Updated: 21 October 2026  |  Effective Date: 21 October 2026*
+*Version 1.8 — Last Updated: 6 November 2026  |  Effective Date: 6 November 2026*
 
-> **SUMMARY: HAFYCH DOES NOT CURRENTLY OFFER A HAFYCH USER ACCOUNT OR CONTENT-STORAGE SERVICE FOR ORDINARY USER CONTENT. OPTIONAL CLOUD FEATURES SEND DATA DIRECTLY TO THE USER'S SELECTED PROVIDER. WRITER STUDIO CAN CONTINUE SYNCHRONIZING AFTER THE USER ENABLES SYNC; COLLABORATION SHARES PROJECT DATA WITH INVITED PARTICIPANTS. REVENUECAT AND APP STORES PROCESS PURCHASE AND ENTITLEMENT DATA. HAFYCH MAY PROCESS SUPPORT EMAILS AND LIMITED PURCHASE INFORMATION AVAILABLE THROUGH PROVIDER DASHBOARDS.**
+> **SUMMARY: SUPPORTED ANDROID VERSIONS OFFER AN OPTIONAL HAFYCH ACCOUNT THROUGH GOOGLE SIGN-IN AND FIREBASE AUTHENTICATION. THE VERIFIED FIREBASE UID CAN BE USED WITH REVENUECAT FOR ACCOUNT-LINKED ENTITLEMENTS. HAFYCH DOES NOT STORE ORDINARY BOOK CONTENT ON ITS OWN CONTENT SERVER. OPTIONAL CLOUD FEATURES SEND DATA DIRECTLY TO THE SELECTED PROVIDER; ENABLED SYNC CAN CONTINUE AUTOMATICALLY AND COLLABORATION SHARES PROJECT DATA WITH INVITED PARTICIPANTS. ACCOUNT AND DATA DELETION CAN BE REQUESTED BY SUPPORT EMAIL.**
 
 ## 1. Controller and Contact
 
@@ -605,7 +606,7 @@ For personal data processed by HAFYCH for its own purposes, the controller is Na
 
 **Privacy email:** nazariihafych@gmail.com
 
-**Website:** https://hafych.github.io/
+**Website:** https://hafych.com/
 
 No data protection officer has been appointed. Privacy requests are handled directly by Nazarii Hafych through the email above. This statement does not prevent appointment of a data protection officer or representative if later required by law.
 
@@ -623,11 +624,11 @@ An organization using an App for its own purposes normally determines why and ho
 
 ### 2.3 Independent Third Parties
 
-Google, Apple, RevenueCat, Google Drive, Dropbox, a user-selected AI provider, GitHub, operating-system file providers, device manufacturers, and other providers may act as processors, service providers, or independent controllers depending on the service and legal context. Their own privacy notices govern processing they independently determine.
+Google, Apple, RevenueCat, Google Drive, Dropbox, a user-selected AI provider, Cloudflare, GitHub, operating-system file providers, device manufacturers, and other providers may act as processors, service providers, or independent controllers depending on the service and legal context. Their own privacy notices govern processing they independently determine.
 
 ## 3. Current Data Architecture
 
-1. No HAFYCH account system. Users do not create a HAFYCH username or password.
+1. Optional HAFYCH account. In supported Android versions, Google sign-in creates or signs into a Firebase Authentication user in the HAFYCH Accounts project. No separate HAFYCH password is needed. Firebase stores account identity; the verified UID is used with RevenueCat for account-linked entitlements. Availability depends on the App, platform and version; anonymous purchase identifiers may remain in versions or sessions without HAFYCH sign-in.
 
 2. No HAFYCH content backend. HAFYCH does not operate a server that stores ordinary User Content.
 
@@ -639,9 +640,9 @@ Google, Apple, RevenueCat, Google Drive, Dropbox, a user-selected AI provider, G
 
 6. Direct support. HAFYCH may receive email, attachments, screenshots, or diagnostic information only when a person contacts support or sends a legal or privacy request.
 
-7. Static Website. The Website is hosted through GitHub Pages; GitHub may process request and security data under its own terms.
+7. Static Website. The primary Website is hosted through Cloudflare Pages; legacy pages remain on GitHub Pages. Cloudflare and GitHub may process request and security data under their own terms.
 
-The absence of a HAFYCH backend does not mean that no data leaves a device. App stores, RevenueCat, selected cloud providers, operating systems, and network providers may process data needed for their functions.
+The absence of a HAFYCH content-storage backend does not mean that no data leaves a device. App stores, RevenueCat, selected cloud providers, operating systems, and network providers may process data needed for their functions.
 
 ## 4. Data HAFYCH and Providers May Process
 
@@ -657,7 +658,7 @@ When a user enables Google Drive or Dropbox, or chooses a folder or file provide
 
 #### 4.2.1 Writer Studio for Android and Google user data
 
-Writer Studio for Android, package `com.writerstudio`, is a local-first writing app. A HAFYCH account is not required. Google Sign-In and Google Drive are optional. When you connect Google, the app can process the connected account's email address, account identifier, display name, and profile image URL when provided by Google. These identify the connected account and associate the requested cloud operations with it; they are not added to RevenueCat customer attributes.
+Writer Studio for Android, package `com.writerstudio`, is a local-first writing app. Local writing does not require a HAFYCH account. HAFYCH sign-in and Google Drive connection are optional, separate features. The HAFYCH account flow is described in Section 4.2.5; this section describes the Drive connection. When you connect Google, the app can process the connected account's email address, account identifier, display name, and profile image URL when provided by Google. These identify the connected account and associate the requested cloud operations with it; they are not added to RevenueCat customer attributes.
 
 The only Drive permission requested is `https://www.googleapis.com/auth/drive.file`. It allows the app to create and manage project files created with the app or otherwise explicitly made available to it within that authorization. Writer Studio does not request unrestricted access to all files in your Drive, Gmail, contacts, or calendar. The app can upload, list, download, restore, and update its project backups and related project files. These files can contain manuscript text, project structure, notes, attachments and other material included in the project, together with file names, identifiers, revisions, modification times, and synchronization information.
 
@@ -665,7 +666,7 @@ Ordinary Google Drive safety copies are portable `.writer` ZIP archives containi
 
 Connecting and enabling Google Drive can enable automatic safety copies on save. Once enabled, synchronization may continue when you edit or save a project; each subsequent transfer does not require another consent prompt. You can control the feature in the app's cloud synchronization settings or disconnect Google Drive. New shared-writing sessions in the current Android interface use Dropbox; Google Drive provides the owner's project safety copies.
 
-Google API data is used to provide the user-facing account, backup, restore, and synchronization functions described here. It is not sold, used for advertising or data brokerage, or used to develop or train generalized AI or machine-learning models. It is not sent to RevenueCat. Writer Studio uses Google API data in accordance with the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including its Limited Use requirements. HAFYCH does not routinely view your Google Drive files; if you voluntarily send a file to support, that separate support communication is handled as described in Section 4.5.
+Google API data is used to provide the user-facing account, backup, restore, and synchronization functions described here. It is not sold, used for advertising or data brokerage, or used to develop or train generalized AI or machine-learning models. Drive file contents and Drive OAuth credentials are not sent to RevenueCat. The separate HAFYCH account flow sends the Firebase UID to RevenueCat as described in Section 4.2.5. Writer Studio uses Google API data in accordance with the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including its Limited Use requirements. HAFYCH does not routinely view your Google Drive files; if you voluntarily send a file to support, that separate support communication is handled as described in Section 4.5.
 
 <a id="writer-studio-dropbox-data"></a>
 
@@ -701,11 +702,21 @@ An explicitly exported `.writer-recovery` bundle is encrypted with a separate re
 
 Optional key backup encrypts project-vault keys with a user-chosen passphrase before saving recovery envelopes to the available recovery stores, which can include a local recovery file, Google Block Store and Dropbox. Google Block Store is a separate recovery service, not the Google Drive project-backup feature. These envelopes contain keys, not a backup of the manuscript. Restoring them requires an available previously saved envelope and the matching passphrase. Losing the required keys, recovery secret or passphrase can prevent access to the corresponding encrypted data.
 
+<a id="hafych-account-data"></a>
+
+#### 4.2.5 Optional HAFYCH account on Android
+
+In supported Android versions, including the Writer Studio account-enabled release configuration, choosing Google sign-in creates or accesses a user record in the shared HAFYCH Accounts Firebase Authentication project. Google verifies your identity; Firebase stores a UID and account profile information such as your email address and display name. The App receives these values to display the account and associate account-linked features with it. Authentication also processes technical information such as IP address, SDK/user-agent information and Firebase App ID for authentication, security and abuse prevention. The App does not receive your Google password.
+
+The verified Firebase UID is passed to RevenueCat as an App User ID to associate supported Premium entitlements with the shared account across participating HAFYCH apps. Google email and display name are not used as the RevenueCat App User ID or set as RevenueCat customer attributes by this account path. Legacy or signed-out sessions may use anonymous RevenueCat IDs. Signing out does not delete the Firebase or RevenueCat records.
+
+The account is shared by participating HAFYCH apps using the same Firebase identity. A request to delete the shared HAFYCH account covers that identity and associated personal data across participating apps, not just Writer Studio. It does not delete the underlying Google account. Use [the deletion page](/account-deletion/) for the manual support process and its consequences. Google Drive and Dropbox connections, files and collaborator copies are separate from this identity service.
+
 ### 4.3 RevenueCat Subscription and Entitlement Data
 
 RevenueCat may process an App User ID assigned by its SDK or provided by the App, purchase history, product identifiers, store, subscription status, entitlement status, trial status, renewal, cancellation, expiration, refund and transaction events, receipt or purchase-token information, currency, locale, country or region, App version, platform version, SDK version, and timestamps. HAFYCH may access customer and transaction views in the RevenueCat dashboard for entitlement support, purchase analytics, fraud prevention, and product operation.
 
-HAFYCH does not operate its own user-account system and does not require a name, email address, or telephone number to create a HAFYCH account. The inspected AllPDF and Writer Studio release configurations use automatically generated anonymous RevenueCat App User IDs, do not set RevenueCat Customer Attributes or advertising identifiers, and have no third-party analytics or attribution integration. There is no application webhook because there is no HAFYCH subscription backend; Google Play real-time developer notifications are connected directly to RevenueCat for subscription-state updates. Store declarations must be updated if this configuration changes.
+Account-enabled Android versions use the verified Firebase UID with RevenueCat after HAFYCH sign-in. Versions or sessions without that sign-in may use automatically generated anonymous RevenueCat App User IDs. The inspected Writer Studio account integration does not set email, phone, display name, advertising identifiers or other RevenueCat customer attributes. It has no HAFYCH subscription webhook; Google Play real-time developer notifications are connected directly to RevenueCat for subscription-state updates. This describes the inspected integration, not every optional SDK capability. Store declarations must reflect each active version.
 
 ### 4.4 Google Play and Future Apple Purchases
 
@@ -715,9 +726,9 @@ The relevant app store may process account information, payment information, dev
 
 If you contact HAFYCH, HAFYCH may process your email address, name if provided, organization if provided, message, attachments, screenshots, device or App information, purchase information, RevenueCat App User ID, diagnostic details, and HAFYCH’s response and internal notes. Do not provide information that is not necessary for the request.
 
-### 4.6 Website and GitHub Pages
+### 4.6 Website hosting: Cloudflare and legacy GitHub Pages
 
-The Website is hosted at https://hafych.github.io/ using GitHub Pages. GitHub and network providers may process IP address, browser and device information, request time, requested page, referrer, security events, cookies or similar data, and logs under their own terms. HAFYCH does not intentionally place advertising cookies or run its own advertising network on the static Website.
+The primary Website is hosted at https://hafych.com/ using Cloudflare Pages and Cloudflare delivery and security services. Legacy pages remain available at https://hafych.github.io/ using GitHub Pages. Cloudflare, GitHub, and network providers may process IP address, browser and device information, request time, requested page, referrer, security events, cookies or similar data, and logs under their own terms. HAFYCH does not intentionally place advertising cookies or run its own advertising network on the static Website.
 
 ### 4.7 Device and App Technical Data
 
@@ -739,7 +750,7 @@ An App may request a device permission only when required for a user-selected fu
 
 Based on the current stated configuration, HAFYCH does not intentionally:
 
-- operate a HAFYCH user-account database or require a HAFYCH username and password;
+- collect your Google password or require a separate HAFYCH password; Firebase does store the HAFYCH account records described above;
 
 - operate a backend that stores ordinary User Content;
 
@@ -755,7 +766,7 @@ Based on the current stated configuration, HAFYCH does not intentionally:
 
 - collect sensitive content merely because a user stores it locally or in a user-selected cloud account.
 
-This Section is limited to HAFYCH’s intentional practices. Operating systems, app stores, RevenueCat, cloud providers, GitHub, and networks may process data independently. A released build or provider configuration that introduces another data flow must be disclosed before or when it becomes active.
+This Section is limited to HAFYCH’s intentional practices. Operating systems, app stores, RevenueCat, cloud providers, Cloudflare, GitHub, and networks may process data independently. A released build or provider configuration that introduces another data flow must be disclosed before or when it becomes active.
 
 ## 6. Purposes and Legal Bases
 
@@ -763,6 +774,7 @@ Where the GDPR, UK GDPR, or another law requires a legal basis, HAFYCH may proce
 
 | **Purpose** | **Typical data** | **Typical legal basis** |
 | --- | --- | --- |
+| Provide optional HAFYCH sign-in and account-linked entitlements | Firebase UID, email, display name, authentication technical data | Performance of the requested account service; legitimate interests in account security and fraud prevention |
 | Provide and restore purchases and entitlements | Purchase history, App User ID, product and entitlement status | Performance of contract; legitimate interests in reliable licensing and fraud prevention |
 | Respond to support, privacy, security, and legal requests | Email, message, attachments, identifiers, diagnostic details | Performance of contract or pre-contract steps; legitimate interests; legal obligation |
 | Protect Apps, users, rights, and provider accounts | Security, entitlement, transaction, abuse, and communication records | Legitimate interests; legal obligations; establishment, exercise, or defense of legal claims |
@@ -776,7 +788,9 @@ HAFYCH will rely on consent where mandatory law requires it for a permission or 
 
 HAFYCH may disclose limited personal data only where necessary and lawful to:
 
-- RevenueCat for subscription, purchase validation, entitlement, analytics, and fraud-prevention functions;
+- Google Firebase Authentication for HAFYCH account identity, authentication and account-security processing;
+
+- RevenueCat for subscription, purchase validation, entitlement, analytics, and fraud-prevention functions, including the verified Firebase UID in account-enabled sessions;
 
 - Google Play or Apple for distribution, purchase, subscription, refund, tax, platform, security, and compliance functions;
 
@@ -786,7 +800,7 @@ HAFYCH may disclose limited personal data only where necessary and lawful to:
 
 - Google or an email provider to receive and respond to support, privacy, security, or legal email;
 
-- GitHub for Website hosting and related request processing;
+- Cloudflare for primary Website hosting, delivery, security and related request processing, and GitHub for legacy Website hosting;
 
 - professional advisers, courts, arbitral tribunals, regulators, law enforcement, platforms, insurers, or other authorities where reasonably necessary to establish, exercise, defend, enforce, or comply with legal rights and obligations; or
 
@@ -796,12 +810,13 @@ HAFYCH does not sell personal data. A user-directed transfer to Google Drive or 
 
 ## 8. International Transfers
 
-RevenueCat, Google, Apple, GitHub, cloud providers, and other Third-Party Services may process data in countries outside your residence, including outside the European Economic Area or United Kingdom. Where HAFYCH is legally responsible for a transfer, HAFYCH may rely on an adequacy decision, provider data-processing terms, standard contractual clauses, another approved transfer mechanism, or a specific lawful derogation. User-directed transfers to a selected provider are also subject to that provider’s terms and transfer safeguards.
+RevenueCat, Google, Apple, Cloudflare, GitHub, cloud providers, and other Third-Party Services may process data in countries outside your residence, including outside the European Economic Area or United Kingdom. Where HAFYCH is legally responsible for a transfer, HAFYCH may rely on an adequacy decision, provider data-processing terms, standard contractual clauses, another approved transfer mechanism, or a specific lawful derogation. User-directed transfers to a selected provider are also subject to that provider’s terms and transfer safeguards.
 
 ## 9. Retention and Deletion
 
 | **Category** | **Typical retention / control** |
 | --- | --- |
+| HAFYCH / Firebase account | Retained while the account is in use until deletion is requested and processed under Section 9.1, subject only to justified, disclosed retention exceptions. |
 | Local User Content | Until the user deletes it, clears App data, resets the device, or uninstalls the App; exported and backup copies may remain elsewhere. |
 | Google Drive, Dropbox, or user-selected provider folder | Controlled by the user and provider. Deleting from the App may not delete the provider copy; deletion must also be performed through the provider. |
 | AI request text | Controlled primarily by the user-selected provider under its terms and the user’s configuration. AllPDF does not store the transmitted text on a HAFYCH backend. |
@@ -809,13 +824,19 @@ RevenueCat, Google, Apple, GitHub, cloud providers, and other Third-Party Servic
 | Support and ordinary correspondence | Ordinarily up to three years after the request is closed; longer where needed for a legal hold, repeated abuse, or an unresolved dispute. |
 | Legal notices and dispute records | Up to six years after final resolution, or longer where a mandatory limitation, enforcement, tax, or records rule requires it. |
 | Tax, accounting, purchase, refund, and compliance records | For the period required by applicable law, platform rules, or legitimate defense and audit needs, which may be up to ten years in some contexts. |
-| Website request data | Determined primarily by GitHub and network providers under their policies; HAFYCH does not operate a separate web-log backend. |
+| Website request data | Determined primarily by Cloudflare, GitHub, and network providers under their policies; HAFYCH does not operate a separate web-log backend. |
 
 ### 9.1 Deletion Requests
 
-You may request deletion of personal data controlled by HAFYCH by emailing nazariihafych@gmail.com with the subject “PRIVACY REQUEST.” HAFYCH may ask for information reasonably necessary to identify the relevant support record, transaction, or RevenueCat App User ID. HAFYCH cannot delete data it does not possess or control, including local files, user-controlled backups, Google Drive or Dropbox files, AI-provider records, copies in a user-selected provider folder, app-store records, or provider data retained under the provider’s own legal obligations.
+Request deletion of your shared HAFYCH account and associated personal data at [the account-deletion page](/account-deletion/) or by emailing [nazariihafych@gmail.com](mailto:nazariihafych@gmail.com?subject=HAFYCH%20account%20deletion). A suggested subject is “HAFYCH account deletion”; no exact subject or special form is required. Name the App and the Google email used for HAFYCH sign-in. You can submit the request without reinstalling the App, signing in, making a purchase or cancelling a subscription. If you no longer control that email, contact support from another address and explain the situation. Never send a password, sign-in code, recovery secret or payment-card details.
 
-Because there is no HAFYCH user account, there is currently no HAFYCH account to delete. Users delete local data through App or device controls and delete cloud data through the selected provider. Purchase records may remain with Google, Apple, RevenueCat, tax authorities, or other providers where legally required.
+Requests are handled manually by Nazarii Hafych. We verify ownership using only information reasonably necessary to protect the account; we do not delete an account solely on an unverified request. After verification, we delete the shared Firebase account record and request or perform deletion of associated RevenueCat customer records and other personal data we control, except specific records that must or may lawfully be retained. The scope is the shared identity across participating HAFYCH apps. We explain any retained categories, reasons and applicable retention period in our response; routine retention schedules do not override a valid erasure right.
+
+Requests are handled manually without undue delay and within the deadlines required by applicable law. We do not set a single fixed processing period for every request or jurisdiction. We communicate the expected handling time, progress and any legally permitted extension by email, within any mandatory notification deadline. This does not permit indefinite postponement or override statutory response or erasure deadlines. A request does not expire because it remains unresolved, and you do not need to submit it again to preserve it. You may reply to the existing email thread for a status update. If we cannot comply in whole or in part, we explain why and the available complaint rights.
+
+Deletion of a HAFYCH account does not delete your Google account, cancel a Google Play subscription, or delete your local books, exports, Google Drive/Dropbox files or copies held by collaborators. Manage subscription cancellation separately through Google Play; cancellation is not a precondition to requesting account deletion. Deletion can end account-linked access across participating apps. Contact support about any continuing paid entitlement; store refund and cancellation rights remain unaffected. Store records and records retained by providers for their own legal obligations are handled under those providers’ policies.
+
+You can also request deletion of specific personal data without deleting the entire account. State the scope in your email; we will explain any account or entitlement function that depends on the data. We cannot remotely erase files that remain solely on your device or in user-controlled storage. The [deletion page](/account-deletion/) distinguishes account data from local files, cloud copies and store records.
 
 ## 10. Privacy Rights
 
@@ -847,7 +868,7 @@ HAFYCH does not currently make a decision that produces legal or similarly signi
 
 ## 15. Cookies and Website Technologies
 
-The static Website may use cookies, local storage, security mechanisms, or request logs supplied by GitHub Pages, the browser, or network providers. HAFYCH does not intentionally place advertising cookies on the Website. Browser controls may be used to block or delete cookies, although provider functionality may be affected.
+The static Website may use cookies, local storage, security mechanisms, or request logs supplied by Cloudflare, legacy GitHub Pages, the browser, or network providers. HAFYCH does not intentionally place advertising cookies on the Website. Browser controls may be used to block or delete cookies, although provider functionality may be affected.
 
 ## 16. Changes to this Privacy Policy
 
@@ -863,7 +884,7 @@ HAFYCH may update this Policy to reflect an App, provider, law, store requiremen
 
 **Public contact address:** Kharkiv Oblast, Kharkiv District, village of Borshchova, Bazivska Street 10, Ukraine
 
-**Website:** [https://hafych.github.io/](https://hafych.github.io/)
+**Website:** [https://hafych.com/](https://hafych.com/)
 
 <br>
 
@@ -871,7 +892,7 @@ HAFYCH may update this Policy to reflect an App, provider, law, store requiremen
 
 # CURRENT TECHNICAL AND PRIVACY SCHEDULE
 
-*Version 1.7 — Updated 21 October 2026 to clarify Writer Studio local encryption, readable Google Drive and Dropbox project transfers, encrypted recovery exports and key-recovery envelopes. Other provider statements retain their stated scope and dates.*
+*Version 1.8 — Updated 6 November 2026 to describe optional Firebase/HAFYCH accounts, RevenueCat identity linking and manual account/data deletion. Existing local encryption, readable cloud files and recovery disclosures remain applicable.*
 
 > **This Schedule is a factual supplement to the Privacy Policy. It does not claim that every HAFYCH App uses every optional feature. A released App’s store declaration and permission prompts must be narrower and exact for that package and version.**
 
@@ -883,9 +904,9 @@ HAFYCH may update this Policy to reflect an App, provider, law, store requiremen
 
 **Apple App Store distribution:** Not currently used as of 29 July 2026
 
-**Website:** https://hafych.github.io/
+**Website:** https://hafych.com/
 
-**User accounts:** No HAFYCH account, login, or registration system
+**User accounts:** Optional shared HAFYCH account through Google sign-in and Firebase Authentication in supported Android versions; no separate HAFYCH password
 
 **HAFYCH backend:** None for ordinary User Content
 
@@ -907,21 +928,22 @@ HAFYCH may update this Policy to reflect an App, provider, law, store requiremen
 | Dropbox for Writer Studio Android | Account/profile and quota information; collaborator emails, identifiers and roles; readable project snapshots, manuscript edits, comments, presence/activity and file metadata without Writer Studio client-side encryption; optional passphrase-encrypted key-recovery envelopes | Directly between app/device, Dropbox and authorized participants; Full Dropbox permission with application-selected project/recovery paths; no HAFYCH content server | Shared writing, invitations, role management, ongoing sync and optional key recovery | User disables sync/disconnects, revokes Dropbox authorization, manages membership and deletes files; downloaded copies and provider history can remain; see Privacy Policy 4.2.2 and 4.2.3 |
 | User-selected folder / operating-system file provider | Selected file contents, names, identifiers, metadata and sync information where the operating system exposes the folder | Directly through the device and selected provider; an Apple-selected folder may be backed by iCloud Drive; no HAFYCH content server | Open, save, import, export, or sync as selected by the user | User manages the folder and provider through operating-system/provider controls |
 | AllPDF AI request | A bounded amount of extracted text, provider/host, request parameters and technical error information; the PDF itself is not sent by this flow | OpenAI, Anthropic, or the OpenAI-compatible host selected by the user, only after document-specific confirmation | Perform the specific AI action requested by the user | User controls the provider account and provider-side deletion/retention; HAFYCH has no copy on an HAFYCH backend |
-| RevenueCat | App User ID; purchase history; product, transaction, subscription, trial, entitlement, refund and status information; app/platform/locale metadata | RevenueCat systems; HAFYCH may view dashboard data | Purchase validation, entitlements, fraud prevention, subscription analytics, support | Request through HAFYCH where record can be identified; provider and store retention may continue |
+| HAFYCH account / Firebase Authentication | Firebase UID, email and display name; authentication technical data | Firebase Authentication and the App; verified UID to RevenueCat | Optional sign-in, shared account identity, security and account-linked entitlements | Manual support request for shared account and associated data; see Privacy Policy 9.1 and /account-deletion/ |
+| RevenueCat | Anonymous App User ID or verified Firebase UID; purchase history; product, transaction, subscription, trial, entitlement, refund and status information; app/platform/locale metadata | RevenueCat systems; HAFYCH may view dashboard data | Purchase validation, entitlements, fraud prevention, subscription analytics, support | Request through HAFYCH where record can be identified; provider and store retention may continue |
 | Google Play | Google account and payment data held by Google; product, order, receipt/purchase token, subscription and refund status available to App/providers | Google systems; limited transaction/status data to HAFYCH or RevenueCat | Distribution, payment, tax, subscription, refund, security, entitlement | Managed through Google account and Google Play; mandatory records may remain |
 | Support email | Email address, message, attachments, screenshots, App/device/purchase details voluntarily supplied | Google email infrastructure and Nazarii Hafych | Support, privacy, legal, security, billing, and dispute handling | Ordinarily retained up to three years; legal records longer as stated in Policy |
-| Website | IP address, browser/device and request data, timestamps, security logs, cookies or similar provider data | GitHub Pages, GitHub, network providers; HAFYCH does not run a separate web backend | Host and secure the Website | Provider-controlled under GitHub policies |
+| Website | IP address, browser/device and request data, timestamps, security logs, cookies or similar provider data | Cloudflare Pages and Cloudflare; GitHub Pages for legacy pages; network providers; HAFYCH does not run a separate web backend | Host and secure the Website | Provider-controlled under Cloudflare or GitHub policies |
 | AI prompt / system clipboard | Selected manuscript text and generated prompt | Device system clipboard; no automatic AI-provider transmission | Let the user copy a prompt for optional use in an external service | User replaces or clears clipboard content and controls any later paste or transmission |
 
 ## 3. RevenueCat Configuration Statement
 
-The inspected AllPDF and Writer Studio release code configures RevenueCat without a custom App User ID, so RevenueCat assigns an anonymous App User ID. The code does not call logIn, setEmail, setPhoneNumber, setDisplayName, setAttributes, or collect advertising identifiers. The current projects have no third-party analytics or attribution integration and no application webhook; Google Play RTDN is connected directly to RevenueCat. Each project uses the `pro` entitlement and is intended to expose monthly and annual packages through its current offering.
+Account-enabled Android versions, including the inspected Writer Studio configuration, call RevenueCat `logIn` with the verified Firebase UID after HAFYCH sign-in. Anonymous App User IDs may be used before sign-in, after sign-out or in versions without account integration. The inspected account path does not set email, phone, display name, other customer attributes or advertising identifiers. Google Play RTDN is connected directly to RevenueCat; there is no HAFYCH subscription webhook. The `pro` entitlement and configured offerings determine available purchases. This does not assert identical configuration for every HAFYCH app or version.
 
-For the current configuration, the Google Play Data safety declaration must include purchase history collected for App functionality and analytics. Personal information and advertising/device identifiers are not introduced by the inspected RevenueCat integration. This conclusion must be rechecked whenever the SDK, release code, RevenueCat project, or provider integrations change.
+Data safety must reflect the actual account-enabled flow: account creation through OAuth; collection of User IDs for account management and functionality, email/display name where used, and purchase history for functionality and subscription analytics. Google/Firebase authentication technical data and other active SDK flows must also be assessed. Service-provider treatment and purposes must match the actual processing; a UID does not by itself imply advertising or third-party sharing.
 
 ## 4. Accounts and Deletion
 
-No HAFYCH account is created, so a HAFYCH account-deletion flow is not applicable. A user may:
+Supported Android versions expose an optional HAFYCH account. The Writer Studio account settings link to a manual request process on [the account-deletion page](/account-deletion/); the button does not itself immediately delete all provider records. Request deletion by support email under Privacy Policy Section 9.1, covering the shared Firebase identity and associated data across participating apps. A user may also:
 
 - delete local data through App or device controls;
 
@@ -929,7 +951,7 @@ No HAFYCH account is created, so a HAFYCH account-deletion flow is not applicabl
 
 - manage or cancel subscriptions through Google Play; and
 
-- request deletion of data controlled by HAFYCH or a RevenueCat customer record by emailing nazariihafych@gmail.com and supplying information reasonably necessary to identify the record.
+- request deletion of the shared HAFYCH account or specific associated data by emailing nazariihafych@gmail.com, with proportionate ownership verification. Cancellation of a store subscription is not required to submit the request.
 
 ## 5. Device Permissions
 

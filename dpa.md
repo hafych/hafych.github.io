@@ -41,7 +41,7 @@ HAFYCH will inform Customer if, in HAFYCH’s reasonable opinion, an instruction
 | Nature of processing | Receiving, accessing, organizing, reviewing, transmitting to approved Subprocessors, troubleshooting, securing, restricting, deleting, and returning data as necessary for the stated purposes. |
 | Purpose | Provide, support, secure, administer, and enforce the App and Customer relationship. |
 | Data subjects | Customer personnel, administrators, contractors, end users, customers, or other persons whose data Customer lawfully supplies. |
-| Personal-data categories | Contact details, organization details, purchase and entitlement data, App User IDs, technical and diagnostic information, support correspondence and attachments, and data Customer expressly provides for support. |
+| Personal-data categories | Contact details, organization details, Firebase account UID and profile where applicable, purchase and entitlement data, App User IDs, technical and diagnostic information, support correspondence and attachments, and data Customer expressly provides for support. |
 | Special categories | Not intentionally requested or approved. Customer must not provide special-category, criminal-offence, child, medical, payment-card, classified, or similarly high-risk data unless HAFYCH expressly agrees in writing and the parties document lawful safeguards. |
 
 ## 5. Customer Obligations
@@ -88,9 +88,9 @@ The parties acknowledge the current architecture: HAFYCH has no ordinary User Co
 
 - minimizing receipt of Customer Personal Data and encouraging redaction of unnecessary content;
 
-- limiting access to Nazarii Hafych and protecting developer, email, store, source-code, and RevenueCat accounts with available account-security controls;
+- limiting access to Nazarii Hafych and protecting developer, email, store, source-code, Firebase and RevenueCat accounts with available account-security controls;
 
-- using provider-supported encrypted transport where data is transmitted to RevenueCat, Google, Apple, GitHub, or email infrastructure;
+- using provider-supported encrypted transport where data is transmitted to RevenueCat, Google, Apple, Cloudflare, GitHub, or email infrastructure;
 
 - maintaining platform and dependency updates reasonably appropriate to the App;
 
@@ -111,9 +111,9 @@ Customer generally authorizes the Subprocessors below for the limited functions 
 | **Provider** | **Service and data** | **Role under this DPA** |
 | --- | --- | --- |
 | RevenueCat, Inc. | Subscription management, App User IDs, purchase history, transaction and entitlement status, subscription analytics | Subprocessor / service provider where processing is on HAFYCH’s behalf |
-| Google LLC and relevant affiliates | Email infrastructure used for support and legal communications; limited message and attachment data | Subprocessor / service provider for HAFYCH-controlled email processing |
+| Google LLC and relevant affiliates | Firebase Authentication for supported HAFYCH account identity (UID, profile and authentication technical data); email infrastructure for support and legal communications | Subprocessor / service provider where processing is on HAFYCH’s behalf; independent roles remain as described in the Privacy Policy |
 
-Google Play, Google Drive, Apple file services, GitHub Pages, device manufacturers, and operating systems may act as independent controllers, user-selected providers, or separate service providers rather than HAFYCH Subprocessors for particular processing. This DPA does not make HAFYCH responsible for processing independently determined by those providers.
+Google Play, Google Drive, Apple file services, Cloudflare Pages, legacy GitHub Pages, device manufacturers, and operating systems may act as independent controllers, user-selected providers, or separate service providers rather than HAFYCH Subprocessors for particular processing. This DPA does not make HAFYCH responsible for processing independently determined by those providers.
 
 ## 9. International Transfers
 
@@ -132,6 +132,8 @@ Customer bears its audit costs and HAFYCH’s reasonable out-of-scope assistance
 A notice from HAFYCH will describe, to the extent known and legally permitted, the nature of the incident, affected data, likely consequences, measures taken or proposed, and a contact point. Notice is not an admission of fault or liability. Customer is responsible for determining whether to notify a supervisory authority, Data Subject, customer, employee, or other person, except where law directly imposes that obligation on HAFYCH.
 
 ## 12. Deletion, Return, and Survival
+
+Individual HAFYCH account and data requests use the [account-deletion page](/account-deletion/) and Privacy Policy Section 9.1. That process covers Firebase identity and associated RevenueCat records where applicable. Applicable statutory rights and deadlines are not displaced by this DPA.
 
 At the end of processor services, HAFYCH will delete or return Customer Personal Data that HAFYCH controls, at Customer’s choice and where technically practicable. HAFYCH may retain data required for legal claims, security, fraud prevention, tax, accounting, platform, or legal obligations, with access restricted to those purposes. Local data, user-selected cloud data, app-store data, and provider records outside HAFYCH’s control must be deleted through the relevant device or provider.
 

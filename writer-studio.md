@@ -24,6 +24,21 @@ compile, and export long-form projects.
 - Writer Studio can prepare copy-ready prompts for use with an external AI
   service; it does not represent those prompts as built-in AI processing.
 
+## Optional HAFYCH account and deletion
+
+Supported Android versions offer an optional HAFYCH account through Google sign-in
+and Firebase Authentication. Local writing remains available without signing in.
+Firebase stores the account identity; its verified UID is used with RevenueCat
+for supported account-linked Premium entitlements across participating HAFYCH apps.
+No separate HAFYCH password is required.
+
+To request deletion, open **Settings → Account → Delete HAFYCH account** or visit
+[Delete your HAFYCH account](/account-deletion/). Requests are processed manually
+through support email after ownership verification, under the published time limits.
+Deleting the shared HAFYCH account does not delete your Google account or local
+books and does not cancel a Google Play subscription. You can submit a request
+without reinstalling the App or cancelling your subscription first.
+
 ## Google Drive access
 
 Google Drive access is optional and starts only after the user chooses to sign
@@ -35,7 +50,7 @@ Studio, rather than all files in the user's Drive.
 Users can disconnect Google Drive from Writer Studio and can revoke the app's
 Google Account access at any time from their Google Account settings.
 When enabled, project safety copies can synchronize automatically after saves.
-The [Privacy Policy, section 4.2.1](https://hafych.github.io/#writer-studio-google-data)
+The [Privacy Policy, section 4.2.1](https://hafych.com/privacy/#writer-studio-google-data)
 explains the Google account data, project data, uses, storage and deletion controls.
 
 Ordinary Google Drive safety copies are readable `.writer` ZIP archives. Writer
@@ -71,7 +86,7 @@ encrypted by Writer Studio before uploading them. The snapshot ZIP archives and
 collaboration JSON files contain readable content; Dropbox and people with the
 relevant file access can read it without the app's local project key or a recovery
 secret. Read the
-[Privacy Policy, sections 4.2.2 and 4.2.3](https://hafych.github.io/#writer-studio-dropbox-data)
+[Privacy Policy, sections 4.2.2 and 4.2.3](https://hafych.com/privacy/#writer-studio-dropbox-data)
 for transferred data, participant access, credential storage and deletion controls.
 
 ## Encryption and recovery
@@ -86,18 +101,18 @@ for transferred data, participant access, credential storage and deletion contro
   recovery envelopes contain keys, not manuscript backups; restoration requires
   a previously saved available envelope and the matching passphrase.
 
-See the [Privacy Policy, section 4.2.4](https://hafych.github.io/#writer-studio-encryption-recovery)
+See the [Privacy Policy, section 4.2.4](https://hafych.com/privacy/#writer-studio-encryption-recovery)
 for local encryption and recovery details. Ordinary cloud files are not
 end-to-end encrypted by Writer Studio. HTTPS and the provider's own storage
 protection are separate from these application encryption mechanisms.
 
 ## Support and legal information
 
-- [Privacy Policy](https://hafych.github.io/#privacy-policy) — Version 1.7,
-  effective 21 October 2026
-- [Terms of Use](https://hafych.github.io/#terms-of-use) — Version 1.4,
-  effective 29 July 2026
-- [Business-to-Business Data Processing Addendum](https://hafych.github.io/dpa/)
+- [Privacy Policy](https://hafych.com/privacy/) — Version 1.8,
+  effective 6 November 2026
+- [Terms of Use](https://hafych.com/terms/) — Version 1.5,
+  effective 6 November 2026
+- [Business-to-Business Data Processing Addendum](https://hafych.com/dpa/)
 - Support: [nazariihafych@gmail.com](mailto:nazariihafych@gmail.com)
 
 Writer Studio is provided by Nazarii Hafych under the HAFYCH brand.

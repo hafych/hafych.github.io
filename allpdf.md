@@ -75,4 +75,4 @@ AllPDF is provided by Nazarii Hafych under the HAFYCH brand.
 - Telephone: +48 571 088 639
 - Website: [https://hafych.github.io/](https://hafych.github.io/)
 - Full [Terms of Use](/#terms-of-use) and
-  [Privacy Policy](/#privacy-policy), Version 1.3, effective 29 July 2026
+  [Privacy Policy](/#privacy-policy), Version 1.8, effective 6 November 2026
