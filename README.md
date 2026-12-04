@@ -22,6 +22,8 @@ Business User terms. Mandatory rights under applicable law are not excluded.
 [Privacy Policy](#privacy-policy) ·
 [Terms of Use](#terms-of-use)
 
+[App-specific terms for seven apps, dated 4 December 2026](#app-specific-terms)
+
 **PART I**
 
 <a id="terms-of-use"></a>
@@ -585,6 +587,40 @@ If an Apple-distributed App fails to conform to a warranty that cannot be discla
 **Website:** [https://hafych.com/](https://hafych.com/)
 
 <br>
+
+<a id="app-specific-terms"></a>
+
+## App-specific terms for HAFYCH software
+
+**Supplement to Terms v1.5, dated 4 December 2026.** This schedule covers the apps below wherever the named feature is offered. An invitation to test an app gives the invited tester access to that build for evaluation. Availability, prices and included features for a paid purchase are those disclosed for the specific app, platform, territory and offer at checkout. This schedule applies prospectively, subject to the notice and consent rules in Section 20. Existing purchases retain the rights acquired with them.
+
+### Using files, recordings and results
+
+| App | What to check when using it |
+| --- | --- |
+| **Scan PDF – Paper to Text** (DocDigitizer) | Scanning and OCR can misread names, amounts, dates, handwriting or page order. Compare the result with the original before signing, filing or paying against it. Keep the original when the recipient requires it. |
+| **All PDF – Editor & Converter** (AllPDF) | Editing, merging, converting or re-saving a PDF can change its layout, forms, metadata or digital signatures. Keep the signed original and validate the exported file. If you intend to redact information, check the exported text, images and metadata before sharing it. |
+| **Speech AI – Audio to Text** | Transcription can omit words, misidentify speakers or reverse meaning. Check quotations and important instructions against the recording. Obtain any permission needed to record, transcribe and disclose another person's speech. |
+| **Voice Recorder – Notes** (Pocket Music Studio) | You decide when to record, annotate, sync or share. Follow applicable recording and workplace rules, including giving notice and obtaining consent where required. Microphone permission on your device does not establish another person's consent. |
+| **Zero Player – Offline Music** (Offline Music Player) | You may play files you are entitled to use. Importing a track grants no additional copyright, redistribution or public-performance rights. Keep a copy of original tracks before moving or deleting them. |
+| **SilentMark – Hidden Watermarks** | A check tests for a keyed watermark supported by the app. A positive result alone cannot establish authorship, ownership, chain of custody or who disclosed a file. Editing or re-encoding can prevent detection. Keep the original, protect the key and corroborate results before making an allegation. |
+| **Writer Studio – Novel Writing** | You retain your rights in your manuscript. Review collaborator access and the destination before sharing. Enabled cloud sync can propagate edits and deletions. Keep an independent copy before restoring or replacing a project. |
+
+Use recordings, documents, music, images and manuscripts only where your use is lawful. Respect copyright exceptions, accessibility rights and other rights granted by applicable law. A license to the app supplies no permission from a speaker, rights holder or collaborator. Keep access and recovery credentials private. Third-party component licenses continue to govern the rights they grant, including any applicable source-code rights.
+
+### Shared Premium, testing and restoration
+
+Where offered, monthly and annual **HAFYCH Premium** plans grant the same shared entitlement for their respective paid periods. The participating apps are Scan PDF, All PDF, Speech AI, SilentMark, Writer Studio and Synchro Translate in versions supporting the shared account. Voice Recorder and Zero Player are outside this shared plan. A TestFlight listing or an invitation by itself grants no paid subscription and makes no promise of a public launch.
+
+In a supported version, sign in to the same verified HAFYCH account to check existing access before buying again. If access is missing, use the app's restore or refresh option and check the original store account. Contact support before starting a second subscription. The billing store manages the original subscription. Changing devices, reinstalling an app or deleting a HAFYCH account does not cancel renewal with the store. For a supported Apple purchase, use Apple subscription settings to manage renewal and Apple's purchase support to request a refund. You may also contact HAFYCH about access or a legal remedy. TestFlight in-app purchases use Apple's test environment. A sandbox purchase supplies test access and does not turn into a paid renewal.
+
+### Complaints, purchase abuse and remedies
+
+Use the support address in Section 23 to report a defect, missing access, duplicate charge or suspected misuse. Identify the app and version, store, approximate date and the problem. If needed to identify a transaction, provide the order reference with unrelated details removed. Keep passwords, full payment details, watermark keys and other people's private files out of your report.
+
+Forging a receipt, misrepresenting ownership of another person's purchase, or deliberately seeking double reimbursement for the same charge is prohibited. An unexpected account mismatch, a good-faith payment dispute, a refund request, a security report or an adverse review alone is not evidence of fraud. Any response to suspected abuse must be proportionate to the evidence and limited to the affected access where feasible. You can ask support to review a mistaken restriction and supply relevant evidence.
+
+Consumers retain applicable rights to conformity, updates and remedies, including correction, a proportionate price reduction or termination and reimbursement where the legal conditions are met. Store support and HAFYCH support are available alongside statutory complaint routes. Applicable rights to withdraw, complain to an authority or seek relief in a competent court are preserved. Business-only indemnities, arbitration and legal-cost clauses do not apply to consumers or displace statutory protections that apply to a particular purchaser. Publishing this supplement does not record anyone's separate acceptance of a business-only clause.
 
 **PART II**
 
