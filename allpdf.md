@@ -32,11 +32,13 @@ it is canceled through Google Play before renewal.
 
 ## Google Drive and Dropbox
 
-Google Drive and Dropbox are optional, user-initiated integrations. Connecting
-an account does not start automatic synchronization. A transfer starts only
-after the user selects a provider and confirms it. Cloud files, authorization
+Google Drive and Dropbox are optional, user-initiated integrations. In Dropbox Studio you can browse folders, upload a PDF or synchronize a linked document. The app keeps a local index of names, paths, sizes, revisions and content hashes. Choosing Sync can upload local changes or download the provider’s copy. Cloud files, authorization
 data, and provider records are controlled by the selected provider under its
 terms.
+
+## Voice notes, web pages and signing
+
+Recording a voice note uses the microphone. Anyone who receives a PDF with that note attached can extract the audio. Converting a web address to PDF contacts the selected site. If you enable a timestamp server for certificate signing, it receives a cryptographic digest and any credentials you specify for that server. The private signing key stays on the device.
 
 ## AI providers
 
@@ -47,7 +49,7 @@ and user controls before data is sent to an AI provider.
 
 ## Purchases and RevenueCat
 
-Google Play processes payments. RevenueCat processes an anonymous App User ID,
+Google Play processes payments. Depending on the build and sign-in state, RevenueCat processes an anonymous App User ID or a verified Firebase UID, along with the
 purchase token and history, product and entitlement status, trial, renewal,
 cancellation, refund, locale, app, platform, and related technical metadata
 needed to validate Pro access. The current integration does not set a user
@@ -56,7 +58,7 @@ attributes.
 
 ## Deletion and support
 
-There is no HAFYCH user account in the current AllPDF release. Users manage app
+In builds with HAFYCH sign-in, you can request [account deletion](/account-deletion/). Users manage app
 files through the app or device, manage cloud files and revoke access through
 Google Drive or Dropbox, and manage subscriptions through Google Play.
 

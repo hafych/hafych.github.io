@@ -6,9 +6,9 @@ permalink: /
 
 # HAFYCH Legal Documents
 
-**Privacy Policy and Technical Schedule: Version 1.8 — Last Updated and Effective: 6 November 2026**
+**Privacy Policy and Technical Schedule: Version 1.8 — Effective 6 November 2026, with app and internal testing disclosures updated 5 December 2026.**
 
-**Terms of Use: Version 1.5 — Last Updated and Effective: 6 November 2026**
+**Terms of Use: Version 1.5 — Effective 6 November 2026. App-specific terms and privacy disclosures updated 5 December 2026.**
 
 These public documents apply to AllPDF, Writer Studio, and other HAFYCH Apps
 as stated in the text. They distinguish Consumer rights from additional
@@ -23,7 +23,7 @@ Business User terms. Mandatory rights under applicable law are not excluded.
 [Terms of Use](#terms-of-use)
 
 [App-specific terms for seven apps](#app-specific-terms) ·
-[Speech AI and Voice Recorder privacy notice, effective 5 December 2026](#speech-privacy)
+[App privacy notices](#app-privacy) · [Speech privacy](#speech-privacy) · [Internal TestFlight privacy](#testflight-privacy)
 
 **PART I**
 
@@ -189,7 +189,7 @@ HAFYCH offers an optional account in supported Android versions, using Firebase 
 
 ### 6.3 Google Drive, Dropbox, and Other User-Selected Storage
 
-Where an App offers Google Drive or Dropbox, or lets you select a folder or file provider exposed by the operating system, files and related metadata may be handled by the App, device, operating system, and selected provider. Connecting a provider does not start automatic synchronization: AllPDF starts a transfer only after the user selects a cloud destination and confirms it. On Apple platforms a user-selected folder can include iCloud Drive when the operating system exposes it; HAFYCH does not operate a separate CloudKit or iCloud content service. Provider permissions, authentication tokens, file references, synchronization data, and file contents are governed by the relevant feature and provider. HAFYCH may receive a file if you separately send it for support.
+Where an App offers Google Drive or Dropbox, or lets you select a folder or file provider exposed by the operating system, files and related metadata may be handled by the App, device, operating system, and selected provider. In All PDF, exporting a result, uploading a file from Studio and synchronizing a linked Dropbox document are separate actions. Choosing Sync can transfer changes to or from Dropbox. On Apple platforms a user-selected folder can include iCloud Drive when the operating system exposes it; HAFYCH does not operate a separate CloudKit or iCloud content service. Provider permissions, authentication tokens, file references, synchronization data, and file contents are governed by the relevant feature and provider. HAFYCH may receive a file if you separately send it for support.
 
 ### 6.4 Backups and Deletion
 
@@ -569,9 +569,9 @@ For an App obtained through Google Play or Managed Google Play, the agreement is
 
 The Privacy Policy and Current Technical and Privacy Schedule must be read together with the Google Play Data safety section. HAFYCH is responsible for keeping store declarations consistent with the released App and embedded SDKs. Supported Android versions offer an optional HAFYCH account through Google sign-in and Firebase Authentication. Request deletion of the shared account and associated personal data through [the account-deletion page](/account-deletion/) or the published support email. Requests are handled manually after proportionate ownership verification, as described in Privacy Policy Section 9.1. Account deletion does not delete your Google account, cancel a Google Play subscription, or automatically erase local books or files in your own cloud storage. Subscription cancellation is not required to submit a deletion request.
 
-### 22.2 Apple Distribution, If Introduced
+### 22.2 Apple Distribution and Internal Testing
 
-This Section applies only if an App is later distributed through Apple. The license is between you and HAFYCH, not Apple. HAFYCH, not Apple, is responsible for the App, maintenance, support, warranties that cannot be disclaimed, product claims, legal compliance, and intellectual-property claims to the extent required by law. The license is limited to Apple-branded products you own or control as permitted by Apple’s usage rules. Apple has no maintenance or support duty.
+This Section applies to Apple-distributed builds, including internal TestFlight builds where applicable. The license is between you and HAFYCH, not Apple. HAFYCH, not Apple, is responsible for the App, maintenance, support, warranties that cannot be disclaimed, product claims, legal compliance, and intellectual-property claims to the extent required by law. The license is limited to Apple-branded products you own or control as permitted by Apple’s usage rules. Apple has no maintenance or support duty.
 
 If an Apple-distributed App fails to conform to a warranty that cannot be disclaimed, you may notify Apple and Apple may refund the purchase price under its terms. Apple has no other warranty obligation to the maximum extent permitted. You must comply with applicable third-party agreements and represent that you are not prohibited by applicable United States sanctions or restricted-person lists. Apple and its subsidiaries are intended third-party beneficiaries of this Apple-specific Section and may enforce it.
 
@@ -593,25 +593,25 @@ If an Apple-distributed App fails to conform to a warranty that cannot be discla
 
 ## App-specific terms for HAFYCH software
 
-**Supplement to Terms v1.5, dated 4 December 2026. Speech-processing descriptions updated 5 December 2026.** This schedule covers the apps below wherever the named feature is offered. An invitation to test an app gives the invited tester access to that build for evaluation. Availability, prices and included features for a paid purchase are those disclosed for the specific app, platform, territory and offer at checkout. This schedule applies prospectively, subject to the notice and consent rules in Section 20. Existing purchases retain the rights acquired with them.
+**Supplement to Terms v1.5, dated 4 December 2026. App-specific terms updated 5 December 2026.** This schedule covers the apps below wherever the named feature is offered. An invitation to test an app gives the invited tester access to that build for evaluation. Availability, prices and included features for a paid purchase are those disclosed for the specific app, platform, territory and offer at checkout. This schedule applies prospectively, subject to the notice and consent rules in Section 20. Existing purchases retain the rights acquired with them.
 
 ### Using files, recordings and results
 
 | App | What to check when using it |
 | --- | --- |
-| **Scan PDF – Paper to Text** (DocDigitizer) | Scanning and OCR can misread names, amounts, dates, handwriting or page order. Compare the result with the original before signing, filing or paying against it. Keep the original when the recipient requires it. |
-| **All PDF – Editor & Converter** (AllPDF) | Editing, merging, converting or re-saving a PDF can change its layout, forms, metadata or digital signatures. Keep the signed original and validate the exported file. If you intend to redact information, check the exported text, images and metadata before sharing it. |
-| **Speech AI – Audio to Text** | The app transcribes speech on your device using an installed model. Transcription can omit words, misidentify speakers or reverse meaning. Check quotations and important instructions against the recording. Obtain any permission needed to record, transcribe and disclose another person's speech. |
-| **Voice Recorder – Notes** (Pocket Music Studio) | Recordings are stored on your device by default. After you install a speech model, you can transcribe offline. Older versions that offer cloud processing, including iOS TestFlight 1.1.1 (8), send audio or text to OpenAI only when you select and confirm the corresponding cloud action. See the [speech privacy notice](/#speech-privacy) for what each action sends. Follow applicable recording and workplace rules, including giving notice and obtaining consent where required. Microphone permission on your device does not establish another person's consent. |
-| **Zero Player – Offline Music** (Offline Music Player) | You may play files you are entitled to use. Importing a track grants no additional copyright, redistribution or public-performance rights. Keep a copy of original tracks before moving or deleting them. |
-| **SilentMark – Hidden Watermarks** | A check tests for a keyed watermark supported by the app. A positive result alone cannot establish authorship, ownership, chain of custody or who disclosed a file. Editing or re-encoding can prevent detection. Keep the original, protect the key and corroborate results before making an allegation. |
-| **Writer Studio – Novel Writing** | You retain your rights in your manuscript. Review collaborator access and the destination before sharing. Enabled cloud sync can propagate edits and deletions. Keep an independent copy before restoring or replacing a project. |
+| **Scan PDF – Paper to Text** (DocDigitizer) | Scanning and OCR can misread names, amounts, dates, handwriting or page order. Compare the result with the original before signing, filing or paying against it. Keep the original when the recipient requires it. Keep the password for an encrypted backup if you intend to restore it. |
+| **All PDF – Editor & Converter** (AllPDF) | Editing, merging, converting or re-saving a PDF can change its layout, forms, metadata or digital signatures. Keep the signed original and validate the exported file. If you intend to redact information, check the exported text, images and metadata before sharing it. A PDF with an attached voice note gives the recipient access to the recording. |
+| **Speech AI – Audio to Text** | The app transcribes speech on your device using an installed model. Transcription can omit words, misidentify speakers or reverse meaning. Check quotations and important instructions against the recording. Obtain any permission needed to record, transcribe and disclose another person's speech. Discard an active recording draft separately when clearing saved transcripts. |
+| **Voice Recorder – Notes** (Pocket Music Studio) | Recordings are stored on your device by default. After you install a speech model, you can transcribe offline. Older versions that offer cloud processing, including iOS TestFlight 1.1.1 (8), send audio or text to OpenAI only when you select and confirm the corresponding cloud action. See the [speech privacy notice](/#speech-privacy) for what each action sends. Follow applicable recording and workplace rules, including giving notice and obtaining consent where required. Microphone permission on your device does not establish another person's consent. To remove a cloud backup, delete the recording in the provider account used by that version. |
+| **Zero Player – Offline Music** (Offline Music Player) | You may play files you are entitled to use. Importing a track grants no additional copyright, redistribution or public-performance rights. Keep a copy of original tracks before moving or deleting them. Choose the intended playback device before casting. A DLNA receiver can receive the track and its title. |
+| **SilentMark – Hidden Watermarks** | A check tests for a keyed watermark supported by the app. A positive result alone cannot establish authorship, ownership, chain of custody or who disclosed a file. Editing or re-encoding can prevent detection. Keep the original, protect the key and corroborate results before making an allegation. An exported JSON receipt can be edited. A readable attribution export can disclose the recipient label you entered. |
+| **Writer Studio – Novel Writing** | You retain your rights in your manuscript. Review collaborator access and the destination before sharing. Enabled cloud sync can propagate edits and deletions. Keep an independent copy before restoring or replacing a project. A reader who has downloaded a reader pack retains a readable copy even if you later revoke project access. |
 
 Use recordings, documents, music, images and manuscripts only where your use is lawful. Respect copyright exceptions, accessibility rights and other rights granted by applicable law. A license to the app supplies no permission from a speaker, rights holder or collaborator. Keep access and recovery credentials private. Third-party component licenses continue to govern the rights they grant, including any applicable source-code rights.
 
 ### Shared Premium, testing and restoration
 
-Where offered, monthly and annual **HAFYCH Premium** plans grant the same shared entitlement for their respective paid periods. The participating apps are Scan PDF, All PDF, Speech AI, SilentMark, Writer Studio and Synchro Translate in versions supporting the shared account. Voice Recorder and Zero Player are outside this shared plan. A TestFlight listing or an invitation by itself grants no paid subscription and makes no promise of a public launch.
+Where offered, monthly and annual **HAFYCH Premium** plans grant the same shared entitlement for their respective paid periods. Scan PDF, All PDF, Speech AI, SilentMark and Writer Studio participate in versions that support the shared account. For Voice Recorder, shared purchase and restoration on iPad are still being tested. Check the offer in your specific build before buying. Zero Player is outside the shared plan. A TestFlight listing or an invitation by itself grants no paid subscription and makes no promise of a public launch.
 
 In a supported version, sign in to the same verified HAFYCH account to check existing access before buying again. If access is missing, use the app's restore or refresh option and check the original store account. Contact support before starting a second subscription. The billing store manages the original subscription. Changing devices, reinstalling an app or deleting a HAFYCH account does not cancel renewal with the store. For a supported Apple purchase, use Apple subscription settings to manage renewal and Apple's purchase support to request a refund. You may also contact HAFYCH about access or a legal remedy. TestFlight in-app purchases use Apple's test environment. A sandbox purchase supplies test access and does not turn into a paid renewal.
 
@@ -627,7 +627,7 @@ Consumers retain applicable rights to conformity, updates and remedies, includin
 
 # PRIVACY POLICY
 
-*Version 1.8 — Effective 6 November 2026. The [speech privacy notice](#speech-privacy) supplements this policy and its technical schedule effective 5 December 2026.*
+*Version 1.8 — Effective 6 November 2026. The [app notices](#app-privacy), [speech notice](#speech-privacy) and [internal TestFlight notice](#testflight-privacy) supplement this policy and its technical schedule effective 5 December 2026.*
 
 > **SUMMARY: SUPPORTED ANDROID VERSIONS OFFER AN OPTIONAL HAFYCH ACCOUNT THROUGH GOOGLE SIGN-IN AND FIREBASE AUTHENTICATION. THE VERIFIED FIREBASE UID CAN BE USED WITH REVENUECAT FOR ACCOUNT-LINKED ENTITLEMENTS. HAFYCH DOES NOT STORE ORDINARY BOOK CONTENT ON ITS OWN CONTENT SERVER. OPTIONAL CLOUD FEATURES SEND DATA DIRECTLY TO THE SELECTED PROVIDER; ENABLED SYNC CAN CONTINUE AUTOMATICALLY AND COLLABORATION SHARES PROJECT DATA WITH INVITED PARTICIPANTS. ACCOUNT AND DATA DELETION CAN BE REQUESTED BY SUPPORT EMAIL.**
 
@@ -669,13 +669,13 @@ Google, Apple, RevenueCat, Google Drive, Dropbox, a user-selected AI provider, C
 
 2. No HAFYCH content backend. HAFYCH does not operate a server that stores ordinary User Content.
 
-3. Local or user-selected storage. Content may remain on the device, be sent directly to Google Drive or Dropbox through a user-enabled cloud feature, or be stored in a folder or file provider that the user selects through the operating system. AllPDF confirms each result-file transfer. Writer Studio's enabled backup and collaboration features can perform subsequent synchronization automatically, including after edits, without a separate confirmation for each transfer.
+3. Local or user-selected storage. Content may remain on the device, be sent directly to Google Drive or Dropbox through a user-enabled cloud feature, or be stored in a folder or file provider that the user selects through the operating system. All PDF can upload a selected file or synchronize a linked document when you use Dropbox Studio. Writer Studio's enabled backup and collaboration features can perform subsequent synchronization automatically, including after edits, without a separate confirmation for each transfer.
 
-4. Optional AI transfer. AllPDF can send a bounded amount of extracted document text—not the PDF file itself—to the AI provider selected and configured by the user, but only after the user invokes an AI action and confirms the document-specific transfer. For the optional cloud actions in older versions of Voice Recorder, see Section 4.8.1.
+4. Speech AI processes speech on the device. Section 4.8.1 describes the optional cloud actions in older Voice Recorder builds. The current All PDF configuration offers local OCR and has no remote AI tool in its catalog.
 
 5. Subscription infrastructure. RevenueCat and the relevant app store may process purchase history, App User IDs, receipts or purchase tokens, entitlement status, and technical metadata.
 
-6. Direct support. HAFYCH may receive email, attachments, screenshots, or diagnostic information only when a person contacts support or sends a legal or privacy request.
+6. Direct support and beta testing. HAFYCH receives the information you send with support, legal or privacy requests. Apple separately shares internal TestFlight usage and crash reports as described in Section 4.7.1.
 
 7. Static Website. The primary Website is hosted through Cloudflare Pages; legacy pages remain on GitHub Pages. Cloudflare and GitHub may process request and security data under their own terms.
 
@@ -689,7 +689,7 @@ Depending on the App, local User Content may include files, notes, text, setting
 
 ### 4.2 Google Drive, Dropbox, and User-Selected File Providers
 
-When a user enables Google Drive or Dropbox, or chooses a folder or file provider through the operating system, the App and provider may process selected file contents, names, identifiers, folder references, metadata, timestamps, synchronization status, authorization scopes, tokens, and error information necessary for the requested action. Google Drive uses the narrow `drive.file` scope. AllPDF never treats connection as upload authorization: a result file is read and uploaded only after the user selects the provider and confirms the transfer. A folder exposed by an Apple operating system can be backed by iCloud Drive, but the current Apps have no separate HAFYCH CloudKit content backend. Transfers occur directly between the device and selected provider; HAFYCH has no content server that receives the file.
+When a user enables Google Drive or Dropbox, or chooses a folder or file provider through the operating system, the App and provider may process selected file contents, names, identifiers, folder references, metadata, timestamps, synchronization status, authorization scopes, tokens, and error information necessary for the requested action. Google Drive uses the narrow `drive.file` scope. In All PDF, you can browse Dropbox folders, upload a selected PDF or synchronize a linked document. Studio keeps a local index of Dropbox file metadata so it can show available files and track revisions. A folder exposed by an Apple operating system can be backed by iCloud Drive, but the current Apps have no separate HAFYCH CloudKit content backend. Transfers occur directly between the device and selected provider; HAFYCH has no content server that receives the file.
 
 <a id="writer-studio-google-data"></a>
 
@@ -773,23 +773,45 @@ An App, operating system, app store, or embedded provider may process App versio
 
 An App may keep limited diagnostic or UX events locally for the current App session and may print them to debug logs in a debug build. The current releases do not send those events to a HAFYCH analytics backend. RevenueCat separately processes subscription and purchase analytics as described above.
 
+<a id="testflight-privacy"></a>
+
+#### 4.7.1 Internal TestFlight testing
+
+When you test a build through TestFlight, Apple automatically collects installation and session counts, the build and device details, and crash reports, and makes these available to HAFYCH. For an invitation sent by email, the reports can identify the tester by name and invitation address. You choose whether to send written feedback or screenshots, which Apple also shares with HAFYCH.
+
+HAFYCH uses these reports to investigate crashes, reproduce problems and check fixes. Apple manages availability in TestFlight. If you also open a support case with HAFYCH, Section 9 gives the retention period for that correspondence. You can direct questions or requests about your tester data to the privacy contact in Section 17. [Apple’s TestFlight privacy notice](https://www.apple.com/legal/privacy/data/en/test-flight/)
+
 ### 4.8 AI Prompts and User-Selected Providers
 
 Writer Studio editor AI actions create copy-ready prompts and place them on the device’s system clipboard. They do not automatically send manuscript text to HAFYCH, OpenAI, or another AI provider. Clipboard content is controlled by the operating system and user; it leaves the device only if the user pastes or otherwise sends it to an external service.
 
-AllPDF lets the user configure OpenAI, Anthropic, or an OpenAI-compatible endpoint. Selecting a PDF remains local and does not start a network request. On the first AI action for each selected document, AllPDF identifies the provider and host, states the exact character count, and requests confirmation. If confirmed, AllPDF sends only the bounded extracted text needed for that action; the PDF file itself is not sent through the AI flow. The selected provider independently controls its processing, retention, model-improvement, security, and international transfers under the user’s relationship with that provider. API credentials entered by the user are stored through the device’s secure-storage facility where supported and are not sent to HAFYCH.
+The current All PDF tool catalog offers no remote AI action. Remote OCR is disabled in this configuration. Using local OCR does not send document text to OpenAI, Anthropic or a custom AI endpoint.
 
 <a id="speech-privacy"></a>
 
 #### 4.8.1 Speech AI and Voice Recorder
 
-**Speech AI – Audio to Text.** Live speech and imported recordings are transcribed on your device. Text correction and summaries also run on your device with an installed text model. You can use these features offline once their respective models are installed. Your audio, transcripts and prompts stay on the device during processing. If you choose to share or export a result, the destination you select can receive it.
+**Speech AI – Audio to Text.** Live speech and imported recordings are transcribed on your device. Text correction and summaries also run on your device with an installed text model. You can use these features offline once their respective models are installed. Your audio, transcripts and prompts stay on the device during processing. If you choose to share or export a result, the destination you select can receive it. During recording, Speech AI saves a local draft of the transcript. Clearing saved history preserves the active draft so you can resume it. Use the draft’s discard action to remove it.
 
-**Voice Recorder – Notes (Pocket Music Studio).** In versions that offer only on-device transcription, live speech and saved recordings are transcribed offline once you install the appropriate model. The app asks you to download a missing model. Reading a previously saved transcript or summary is also local. If you connect Dropbox and choose to upload recordings or enable automatic backup, Dropbox receives those recordings and their backup filenames. You can disconnect Dropbox in the app and delete uploaded copies in Dropbox.
+**Voice Recorder – Notes (Pocket Music Studio).** In versions that offer only on-device transcription, live speech and saved recordings are transcribed offline once you install the appropriate model. The app asks you to download a missing model. Reading a previously saved transcript or summary is also local. If you connect Dropbox and choose to upload recordings or enable automatic backup, Dropbox receives those recordings and their backup filenames. For that connection, Voice Recorder saves the Dropbox account identifier, email when supplied and a refresh token in protected device storage. You can disconnect Dropbox in the app and delete uploaded copies in Dropbox.
 
 **Model downloads in both apps.** When you download a model, the app requests its files from Hugging Face, GitHub or Alpha Cephei, depending on the model. The host and its delivery providers receive the file request and ordinary connection data such as your IP address. Recordings and transcript text stay off that connection. Account sign-in and purchase verification use separate connections where those features are enabled.
 
-**Older Voice Recorder versions with cloud options, including iOS TestFlight 1.1.1 (8).** If you select cloud transcription and confirm the transfer, the app sends the selected audio file to OpenAI. If you select a cloud summary and confirm the transfer, it sends the transcript text to OpenAI, even if the transcript was created offline. OpenAI processes the submitted material under the terms applicable to the configured API account. Deleting a local recording or transcript does not delete a copy previously sent to a provider.
+**Older Voice Recorder versions with cloud options, including iOS TestFlight 1.1.1 (8).** Build 1.1.1 (8) includes Google Drive backup for selected recordings. Copies you upload remain in your Drive account until you delete them there. If you select cloud transcription and confirm the transfer, the app sends the selected audio file to OpenAI. If you select a cloud summary and confirm the transfer, it sends the transcript text to OpenAI, even if the transcript was created offline. OpenAI processes the submitted material under the terms applicable to the configured API account. Deleting a local recording or transcript does not delete a copy previously sent to a provider.
+
+<a id="app-privacy"></a>
+
+#### 4.8.2 Files, backups and sharing by app
+
+**Scan PDF.** Scanning and text recognition use the device. The library stores page images, recognized text, titles and tags locally. The app-lock PIN controls entry to the app. It does not encrypt the library files. If you start a Dropbox backup, Scan PDF encrypts a password-protected `.ddz` archive on the device before uploading it. If you enable scheduled backups, the app keeps the backup password in the operating system’s secure storage and checks for a due backup while the app is open. Disconnecting clears the local connection, stops scheduled backups and attempts to revoke Scan PDF’s Dropbox authorization. You can revoke access in Dropbox’s connected-app settings and delete existing archives in Dropbox.
+
+**All PDF.** Recording a voice note uses the microphone. If you attach it to a PDF, anyone who receives that PDF can extract and listen to the audio. Dropbox Studio keeps a local index that can include names, paths, sizes, revisions and content hashes. Selecting Upload sends the file to Dropbox. Selecting Sync for a linked PDF can upload local changes or download the provider’s copy. When you convert a web address to PDF, the app requests that address from the selected website, which receives ordinary connection information such as your IP address. When you choose a timestamp server for certificate signing, the app sends a cryptographic digest and any credentials you specified for that server. Your private signing key stays on the device.
+
+**Zero Player.** When you choose a DLNA playback device on your local network, the receiver can read the audio stream and track information, including its title. A library backup is a separate export. Its readable settings file can include playlists, favorites, listening history, folder paths and playback preferences. Review it before sharing it.
+
+**SilentMark.** By default the device keeps the latest 20 operations, including the file’s base name, operation, outcome and time. A verification receipt is an editable JSON file containing the file name, SHA-256 digest, UTC verification time and recovered watermark label. The receipt omits the secret key, full file path and media. The optional encrypted attribution ledger can associate the recipient label you enter with an asset, its digest and a time. Choose a readable export when you intend to disclose those details or an encrypted backup when you want the contents to remain protected.
+
+**Writer Studio.** Dictation requests on-device speech recognition from the operating system and requires support on the device. A reader-pack ZIP contains readable manuscript text in Markdown and HTML and related metadata. A recipient keeps any copy already downloaded, including after you revoke collaboration access. The app also keeps a local diagnostic journal of up to 200 event codes and timestamps. You choose whether to export diagnostics.
 
 ### 4.9 Permissions
 
@@ -825,6 +847,7 @@ Where the GDPR, UK GDPR, or another law requires a legal basis, HAFYCH may proce
 | --- | --- | --- |
 | Provide optional HAFYCH sign-in and account-linked entitlements | Firebase UID, email, display name, authentication technical data | Performance of the requested account service; legitimate interests in account security and fraud prevention |
 | Provide and restore purchases and entitlements | Purchase history, App User ID, product and entitlement status | Performance of contract; legitimate interests in reliable licensing and fraud prevention |
+| Investigate and fix issues in internal beta builds | TestFlight build, installation, session and crash information and any feedback the tester submits | Legitimate interests in diagnosing defects and verifying fixes |
 | Respond to support, privacy, security, and legal requests | Email, message, attachments, identifiers, diagnostic details | Performance of contract or pre-contract steps; legitimate interests; legal obligation |
 | Protect Apps, users, rights, and provider accounts | Security, entitlement, transaction, abuse, and communication records | Legitimate interests; legal obligations; establishment, exercise, or defense of legal claims |
 | Comply with law, sanctions, tax, accounting, platform, and court requirements | Transaction, identity, correspondence, and legal records | Legal obligation; legitimate interests in compliance and defense |
@@ -845,7 +868,7 @@ HAFYCH may disclose limited personal data only where necessary and lawful to:
 
 - Google, Apple, Google Drive, Dropbox, or another user-selected operating-system file provider to perform a feature the user requests;
 
-- OpenAI, Anthropic, or a user-configured OpenAI-compatible provider when the AllPDF user explicitly confirms an AI text request;
+- the website you select for conversion in All PDF or the timestamp service you select for certificate signing, as described in Section 4.8.2;
 
 - GitHub, Hugging Face or Alpha Cephei and their delivery providers for speech-model downloads, and OpenAI for confirmed cloud actions in older Voice Recorder versions as described in Section 4.8.1;
 
@@ -870,7 +893,7 @@ RevenueCat, Google, Apple, Cloudflare, GitHub, cloud providers, and other Third-
 | HAFYCH / Firebase account | Retained while the account is in use until deletion is requested and processed under Section 9.1, subject only to justified, disclosed retention exceptions. |
 | Local User Content | Until the user deletes it, clears App data, resets the device, or uninstalls the App; exported and backup copies may remain elsewhere. |
 | Google Drive, Dropbox, or user-selected provider folder | Controlled by the user and provider. Deleting from the App may not delete the provider copy; deletion must also be performed through the provider. |
-| AllPDF AI request text | Controlled primarily by the user-selected provider under its terms and the user’s configuration. AllPDF does not store the transmitted text on a HAFYCH backend. |
+| Internal TestFlight reports and feedback | Apple controls availability in TestFlight. HAFYCH uses the information to investigate and retest the reported issue. Separate support correspondence follows the period below. |
 | RevenueCat purchase and entitlement data | Retained under RevenueCat and app-store policies and as needed for entitlement, refund, fraud, tax, legal, and support purposes. HAFYCH may request deletion of a RevenueCat customer record where legally appropriate and technically identifiable. |
 | Support and ordinary correspondence | Ordinarily up to three years after the request is closed; longer where needed for a legal hold, repeated abuse, or an unresolved dispute. |
 | Legal notices and dispute records | Up to six years after final resolution, or longer where a mandatory limitation, enforcement, tax, or records rule requires it. |
@@ -943,7 +966,7 @@ HAFYCH may update this Policy to reflect an App, provider, law, store requiremen
 
 # CURRENT TECHNICAL AND PRIVACY SCHEDULE
 
-*Version 1.8 — Updated 6 November 2026 to describe optional Firebase/HAFYCH accounts, RevenueCat identity linking and manual account/data deletion. Existing local encryption, readable cloud files and recovery disclosures remain applicable.*
+*Version 1.8 — Account disclosures effective 6 November 2026. App data flows and internal TestFlight disclosures updated 5 December 2026.*
 
 > **This Schedule is a factual supplement to the Privacy Policy. It does not claim that every HAFYCH App uses every optional feature. A released App’s store declaration and permission prompts must be narrower and exact for that package and version.**
 
@@ -953,7 +976,7 @@ HAFYCH may update this Policy to reflect an App, provider, law, store requiremen
 
 **Current confirmed store distribution:** Google Play
 
-**Apple App Store distribution:** Not currently used as of 29 July 2026
+**Apple beta distribution:** Internal TestFlight testing. A beta invitation provides access to the test build.
 
 **Website:** https://hafych.com/
 
@@ -975,12 +998,12 @@ HAFYCH may update this Policy to reflect an App, provider, law, store requiremen
 | --- | --- | --- | --- | --- |
 | Local App use | User-selected content, settings, local metadata, files depending on App | Device and operating-system storage; HAFYCH does not receive ordinary content | Provide the selected App function | User deletes through App/device; uninstall may not delete exports or backups |
 | Google Drive | Connected account email, identifier and profile when supplied; readable project archives without Writer Studio client-side encryption; names, file identifiers, revisions, timestamps, authorization and sync information | Directly between app/device and Google Drive within `drive.file`; no HAFYCH content server | Writer Studio backup, restore and enabled automatic project safety copies; AllPDF user-confirmed result transfers | User disables sync or disconnects, revokes Google authorization and deletes local/provider copies; see Privacy Policy 4.2.1 and 4.2.3 |
-| Dropbox for AllPDF | A result file selected for upload, its name and transfer metadata, authorization and error information | Directly to Dropbox after the user selects Dropbox and confirms the transfer; no HAFYCH content server | Save a completed AllPDF result at the user's request | User disconnects the provider and deletes the file through Dropbox |
+| Dropbox for All PDF | Selected PDF content, file name, folder path, size, revision, content hash and authorization data | Between the device and Dropbox, with a local index of file metadata | Browse folders, upload a file or synchronize a linked document | User chooses the action and manages cloud copies in Dropbox |
 | Dropbox for Writer Studio Android | Account/profile and quota information; collaborator emails, identifiers and roles; readable project snapshots, manuscript edits, comments, presence/activity and file metadata without Writer Studio client-side encryption; optional passphrase-encrypted key-recovery envelopes | Directly between app/device, Dropbox and authorized participants; Full Dropbox permission with application-selected project/recovery paths; no HAFYCH content server | Shared writing, invitations, role management, ongoing sync and optional key recovery | User disables sync/disconnects, revokes Dropbox authorization, manages membership and deletes files; downloaded copies and provider history can remain; see Privacy Policy 4.2.2 and 4.2.3 |
 | User-selected folder / operating-system file provider | Selected file contents, names, identifiers, metadata and sync information where the operating system exposes the folder | Directly through the device and selected provider; an Apple-selected folder may be backed by iCloud Drive; no HAFYCH content server | Open, save, import, export, or sync as selected by the user | User manages the folder and provider through operating-system/provider controls |
 | Speech-model download in Speech AI or Voice Recorder | Requested model file, IP address and ordinary connection data | Model host and delivery providers listed in Section 4.8.1 | Install a model for offline use | User chooses the download. The host controls its request logs. |
 | Cloud action in older Voice Recorder versions that offer it | Selected audio for cloud transcription, transcript text for a cloud summary | OpenAI after the user selects and confirms the action | Perform the requested cloud operation | Provider retention applies to submitted material. See Section 4.8.1. |
-| AllPDF AI request | A bounded amount of extracted text, provider/host, request parameters and technical error information; the PDF itself is not sent by this flow | OpenAI, Anthropic, or the OpenAI-compatible host selected by the user, only after document-specific confirmation | Perform the specific AI action requested by the user | User controls the provider account and provider-side deletion/retention; HAFYCH has no copy on an HAFYCH backend |
+| Internal TestFlight | Build, install and session details, device information, crashes and any submitted feedback | Apple and HAFYCH through TestFlight | Investigate and retest beta issues | Apple collects usage and crashes automatically. Feedback and screenshots are optional. See Section 4.7.1. |
 | HAFYCH account / Firebase Authentication | Firebase UID, email and display name; authentication technical data | Firebase Authentication and the App; verified UID to RevenueCat | Optional sign-in, shared account identity, security and account-linked entitlements | Manual support request for shared account and associated data; see Privacy Policy 9.1 and /account-deletion/ |
 | RevenueCat | Anonymous App User ID or verified Firebase UID; purchase history; product, transaction, subscription, trial, entitlement, refund and status information; app/platform/locale metadata | RevenueCat systems; HAFYCH may view dashboard data | Purchase validation, entitlements, fraud prevention, subscription analytics, support | Request through HAFYCH where record can be identified; provider and store retention may continue |
 | Google Play | Google account and payment data held by Google; product, order, receipt/purchase token, subscription and refund status available to App/providers | Google systems; limited transaction/status data to HAFYCH or RevenueCat | Distribution, payment, tax, subscription, refund, security, entitlement | Managed through Google account and Google Play; mandatory records may remain |
@@ -1008,7 +1031,11 @@ Supported Android versions expose an optional HAFYCH account. The Writer Studio 
 
 ## 5. Device Permissions
 
-The inspected Writer Studio Android manifest declares microphone access for its user-invoked dictation feature. AllPDF declares camera access for user-invoked capture and scan features; it does not request microphone, advertising-ID, or broad all-files access. Network access is supplied through the platform and provider libraries used for user-invoked Google Drive, Dropbox, AI, RevenueCat, and Google Play functions. Each permission must remain limited to the feature the user requests, be explained by the operating system and store documentation, and be rechecked in the final merged release manifest before every publication.
+The inspected Writer Studio Android manifest declares microphone access for its user-invoked dictation feature.
+
+On iPhone, iPad, and Android, AllPDF requests camera access when you scan a document and microphone access when you choose to record an audio note. Audio is recorded on your device. If you include the note in a PDF and choose to share or upload that document, the recipient or storage provider can receive the audio with it. AllPDF does not request advertising-ID or broad all-files access.
+
+Network use depends on the selected feature, including cloud storage, URL conversion, timestamping, sign-in and purchase verification. Each permission must remain limited to the feature the user requests, be explained by the operating system and store documentation, and be rechecked in the final merged release manifest before every publication.
 
 ## 6. Security and Responsibility
 
