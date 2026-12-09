@@ -108,10 +108,8 @@ protection are separate from these application encryption mechanisms.
 
 ## Support and legal information
 
-- [Privacy Policy](https://hafych.com/privacy/) — Version 1.8,
-  effective 6 November 2026
-- [Terms of Use](https://hafych.com/terms/) — Version 1.5,
-  effective 6 November 2026
+- [Privacy Policy](https://hafych.com/privacy/)
+- [Terms of Use](https://hafych.com/terms/)
 - [Business-to-Business Data Processing Addendum](https://hafych.com/dpa/)
 - Support: [nazariihafych@gmail.com](mailto:nazariihafych@gmail.com)
 

@@ -6,9 +6,20 @@ permalink: /account-deletion/
 
 # Delete your HAFYCH account and data
 
-For **Writer Studio for Android** and other apps using the shared HAFYCH account.
+For **Writer Studio for Android**, **Voice Recorder** and other apps using the shared HAFYCH account.
 Provided by **Nazarii Hafych**, a natural person acting under the HAFYCH brand.
-Updated 6 November 2026.
+Updated 9 December 2026.
+
+## Delete the account in Voice Recorder on iPhone or iPad
+
+1. Open **About**, then **HAFYCH account & Premium**.
+2. Choose **Delete HAFYCH account** and confirm.
+3. Sign in again with the same Google or Apple account.
+
+The app then deletes the shared Firebase account record. For an account with
+Apple sign-in it also revokes the Apple authorization. We delete the associated
+RevenueCat customer record manually afterwards, except records that we must or
+may lawfully keep. If you cannot use the app, send a request as described below.
 
 ## Send a deletion request
 
@@ -18,8 +29,9 @@ subject or special form.
 
 1. State that you want to delete your shared HAFYCH account and associated data,
    or identify the specific data you want deleted.
-2. Give the app name (for example, Writer Studio) and the Google email used for
-   HAFYCH sign-in. Prefer sending from that email if you still control it.
+2. Give the app name (for example, Writer Studio) and the email used for HAFYCH
+   sign-in. If you hid your email from Apple, give the private relay address.
+   Prefer sending from that email if you still control it.
 3. If you cannot access that email, explain this to support from another address.
    We will use a proportionate alternative ownership check.
 
@@ -35,7 +47,7 @@ or delete anything automatically. In supported Writer Studio versions,
 
 ## What deletion covers
 
-Google sign-in is a way to authenticate. In account-enabled versions it creates
+Google or Apple sign-in is a way to authenticate. In account-enabled versions it creates
 or accesses a separate HAFYCH user record in Firebase Authentication, without
 requiring a separate HAFYCH password. The verified Firebase UID is also used with
 RevenueCat for supported account-linked entitlements.
@@ -72,14 +84,15 @@ submit it again.** Reply to your existing email thread if you need a status upda
 
 ## What is separate from your HAFYCH account
 
-- **Your Google account is not deleted.** HAFYCH does not delete your identity
+- **Your Google or Apple account is not deleted.** HAFYCH does not delete your identity
   with Google or another external sign-in provider.
-- **Google Play subscriptions are not cancelled automatically.** Manage them in
-  [Google Play subscriptions](https://play.google.com/store/account/subscriptions).
+- **Store subscriptions are not cancelled automatically.** Manage them in
+  [Google Play subscriptions](https://play.google.com/store/account/subscriptions)
+  or in the [App Store](https://apps.apple.com/account/subscriptions).
   Cancellation is not a condition for submitting your deletion request. Contact
   support about continuing paid entitlements; store cancellation and refund rights
   remain unaffected.
-- **Your books and files are separate.** Local books, exports, Google Drive and
+- **Your books, recordings and files are separate.** Local books, recordings, exports, Google Drive and
   Dropbox files, backups and copies already held by collaborators are not
   automatically deleted. Manage those copies through your device or provider.
 - **Independent provider records may remain.** Google Play and other providers

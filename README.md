@@ -6,9 +6,9 @@ permalink: /
 
 # HAFYCH Legal Documents
 
-**Privacy Policy and Technical Schedule: Version 1.8 — Effective 6 November 2026, with app and internal testing disclosures updated 5 December 2026.**
+**Privacy Policy and Technical Schedule: Version 1.10 — Effective 9 December 2026.**
 
-**Terms of Use: Version 1.5 — Effective 6 November 2026. App-specific terms and privacy disclosures updated 5 December 2026.**
+**Terms of Use: Version 1.7 — Effective 9 December 2026.**
 
 These public documents apply to AllPDF, Writer Studio, and other HAFYCH Apps
 as stated in the text. They distinguish Consumer rights from additional
@@ -31,7 +31,7 @@ Business User terms. Mandatory rights under applicable law are not excluded.
 
 # TERMS OF USE AND END USER LICENSE AGREEMENT
 
-*Version 1.5 — Last Updated: 6 November 2026  |  Effective Date: 6 November 2026*
+*Version 1.7 — Last Updated: 9 December 2026  |  Effective Date: 9 December 2026*
 
 > **IMPORTANT: THE APPS ARE FOR PERSONS AGED 18 OR OLDER. THESE TERMS APPLY TO BOTH CONSUMERS AND BUSINESS USERS. SPECIAL BUSINESS-ONLY PROVISIONS APPLY WHEN AN APP IS USED FOR TRADE, BUSINESS, CRAFT, PROFESSION, ORGANIZATIONAL, INSTITUTIONAL, OR OTHER NON-CONSUMER PURPOSES. MANDATORY CONSUMER RIGHTS ARE NOT EXCLUDED.**
 
@@ -81,7 +81,7 @@ These Terms apply to all Apps unless App-specific terms expressly override a pro
 
 ### 3.1 Age and Legal Capacity
 
-You must be at least 18 years old and have legal capacity to enter into these Terms. Supported Android versions offer an optional HAFYCH account through Google sign-in and Firebase Authentication. HAFYCH does not ask for a date of birth during this sign-in and does not independently verify age. The absence of technical age verification does not authorize use by a person under 18.
+You must be at least 18 years old and have legal capacity to enter into these Terms. Current App versions ask you to confirm on first use that you are 18 or older, that you accept these Terms and that you have read the Privacy Policy. They ask again when these documents change materially. HAFYCH does not ask for a date of birth, including during optional HAFYCH account sign-in, and does not independently verify age. The absence of technical age verification does not authorize use by a person under 18.
 
 ### 3.2 Acting for an Organization
 
@@ -185,7 +185,7 @@ You retain any rights you lawfully hold in User Content. You grant HAFYCH only t
 
 ### 6.2 User Content and HAFYCH Service Boundary
 
-HAFYCH offers an optional account in supported Android versions, using Firebase Authentication and Google sign-in. It does not offer a HAFYCH content-storage service for ordinary User Content. Depending on the requested feature and platform, User Content may be handled by the App, the operating system, a user-selected Third-Party Service, or HAFYCH support when the user sends it for support. HAFYCH can access, retrieve, restore, or delete only content that it actually receives or controls.
+HAFYCH offers an optional account in supported App versions, using Firebase Authentication. You sign in with Google or, in Voice Recorder for iPhone and iPad, with Google or Apple. It does not offer a HAFYCH content-storage service for ordinary User Content. Depending on the requested feature and platform, User Content may be handled by the App, the operating system, a user-selected Third-Party Service, or HAFYCH support when the user sends it for support. HAFYCH can access, retrieve, restore, or delete only content that it actually receives or controls.
 
 ### 6.3 Google Drive, Dropbox, and Other User-Selected Storage
 
@@ -209,11 +209,13 @@ You must comply with applicable Third-Party Service terms. A third party may sus
 
 ### 8.1 Purchase Infrastructure
 
-AllPDF and Writer Studio premium features are currently offered through Google Play and RevenueCat-supported entitlement infrastructure. The purchase screen must show the localized total price, billing period, automatic-renewal terms, trial terms when eligible, and a cancellation route before the user starts the Google Play purchase flow. RevenueCat validates purchase tokens and communicates subscription and entitlement status to the App. HAFYCH generally does not receive a full payment-card number, CVV, or complete bank-account credentials.
+Premium features of HAFYCH Apps are offered through Google Play and, in iPhone and iPad versions that include an App Store purchase, through Apple's In-App Purchase, with RevenueCat-supported entitlement infrastructure. The purchase screen must show the localized total price, billing period, automatic-renewal terms, trial terms when eligible, and a cancellation route before the user starts the Google Play or App Store purchase flow. RevenueCat validates Google Play purchase tokens and App Store transactions and communicates subscription and entitlement status to the App. HAFYCH generally does not receive a full payment-card number, CVV, or complete bank-account credentials.
 
 ### 8.2 Auto-Renewal and Cancellation
 
-An auto-renewing subscription renews for successive monthly or annual billing periods until canceled through Google Play before renewal. An eligible one-month free trial converts automatically to the selected paid plan at the localized price shown before purchase unless canceled before the trial ends. The App provides access to Google Play subscription management; deleting the App does not cancel a subscription. Renewal timing, price notices, grace periods, billing retries, cancellation, restoration, and refund procedures may be controlled by Google Play. When a current subscriber changes plans, the timing and charge follow the replacement terms shown by Google Play before confirmation. AllPDF’s current monthly and annual base plans are configured to charge the new plan at the end of the current billing cycle. Another App or a future configuration may use different timing; the Google Play confirmation controls.
+An auto-renewing subscription renews for successive monthly or annual billing periods until canceled before renewal through the store that sold it: Google Play, or the App Store as described below. An eligible one-month free trial converts automatically to the selected paid plan at the localized price shown before purchase unless canceled before the trial ends. The App provides access to Google Play subscription management; deleting the App does not cancel a subscription. Renewal timing, price notices, grace periods, billing retries, cancellation, restoration, and refund procedures may be controlled by Google Play. When a current subscriber changes plans, the timing and charge follow the replacement terms shown by Google Play before confirmation. AllPDF’s current monthly and annual base plans are configured to charge the new plan at the end of the current billing cycle. Another App or a future configuration may use different timing; the Google Play confirmation controls.
+
+**App Store subscriptions.** Payment is charged to your Apple Account when you confirm the purchase. The subscription renews automatically unless you turn off automatic renewal at least 24 hours before the end of the current period, and your Apple Account is charged for the renewal within 24 hours before the current period ends. You can manage and cancel the subscription in your Apple Account settings; deleting the App does not cancel it. If a free trial is offered, any unused part of it ends when you buy a subscription. Price notices, billing retries, refunds and plan changes for an App Store subscription follow Apple's rules and the confirmation Apple shows.
 
 ### 8.3 Refunds and Consumer Rights
 
@@ -567,13 +569,15 @@ The controlling language is English. A translation may be provided for convenien
 
 For an App obtained through Google Play or Managed Google Play, the agreement is between you and HAFYCH, not Google, except to the extent Google’s mandatory terms state otherwise. Google may distribute the App, process payments, manage subscriptions, restore purchases, or enforce platform rules. HAFYCH is responsible for the App and App support to the extent stated in these Terms or required by law. You must comply with Google Play terms and may manage subscriptions and refunds through Google’s interfaces.
 
-The Privacy Policy and Current Technical and Privacy Schedule must be read together with the Google Play Data safety section. HAFYCH is responsible for keeping store declarations consistent with the released App and embedded SDKs. Supported Android versions offer an optional HAFYCH account through Google sign-in and Firebase Authentication. Request deletion of the shared account and associated personal data through [the account-deletion page](/account-deletion/) or the published support email. Requests are handled manually after proportionate ownership verification, as described in Privacy Policy Section 9.1. Account deletion does not delete your Google account, cancel a Google Play subscription, or automatically erase local books or files in your own cloud storage. Subscription cancellation is not required to submit a deletion request.
+The Privacy Policy and Current Technical and Privacy Schedule must be read together with the Google Play Data safety section. HAFYCH is responsible for keeping store declarations consistent with the released App and embedded SDKs. Supported versions offer an optional HAFYCH account through Firebase Authentication, as described in Privacy Policy Section 4.2.5. In Voice Recorder for iPhone and iPad you can delete the account in the app. In every case you can request deletion of the shared account and associated personal data through [the account-deletion page](/account-deletion/) or the published support email. Requests are handled manually after proportionate ownership verification, as described in Privacy Policy Section 9.1. Account deletion does not delete your Google or Apple account, cancel a Google Play or App Store subscription, or automatically erase local books or files in your own cloud storage. Subscription cancellation is not required to submit a deletion request.
 
 ### 22.2 Apple Distribution and Internal Testing
 
 This Section applies to Apple-distributed builds, including internal TestFlight builds where applicable. The license is between you and HAFYCH, not Apple. HAFYCH, not Apple, is responsible for the App, maintenance, support, warranties that cannot be disclaimed, product claims, legal compliance, and intellectual-property claims to the extent required by law. The license is limited to Apple-branded products you own or control as permitted by Apple’s usage rules. Apple has no maintenance or support duty.
 
 If an Apple-distributed App fails to conform to a warranty that cannot be disclaimed, you may notify Apple and Apple may refund the purchase price under its terms. Apple has no other warranty obligation to the maximum extent permitted. You must comply with applicable third-party agreements and represent that you are not prohibited by applicable United States sanctions or restricted-person lists. Apple and its subsidiaries are intended third-party beneficiaries of this Apple-specific Section and may enforce it.
+
+For an App obtained through the App Store, read the Privacy Policy and Current Technical and Privacy Schedule together with the App Privacy details on the App's App Store page. App Store purchases and subscriptions are also governed by Apple's Media Services Terms and are managed in your Apple Account settings.
 
 ## 23. Contact
 
@@ -593,7 +597,7 @@ If an Apple-distributed App fails to conform to a warranty that cannot be discla
 
 ## App-specific terms for HAFYCH software
 
-**Supplement to Terms v1.5, dated 4 December 2026. App-specific terms updated 5 December 2026.** This schedule covers the apps below wherever the named feature is offered. An invitation to test an app gives the invited tester access to that build for evaluation. Availability, prices and included features for a paid purchase are those disclosed for the specific app, platform, territory and offer at checkout. This schedule applies prospectively, subject to the notice and consent rules in Section 20. Existing purchases retain the rights acquired with them.
+**Supplement to the Terms, dated 4 December 2026. App-specific terms updated 5 December 2026.** This schedule covers the apps below wherever the named feature is offered. An invitation to test an app gives the invited tester access to that build for evaluation. Availability, prices and included features for a paid purchase are those disclosed for the specific app, platform, territory and offer at checkout. This schedule applies prospectively, subject to the notice and consent rules in Section 20. Existing purchases retain the rights acquired with them.
 
 ### Using files, recordings and results
 
@@ -603,7 +607,7 @@ If an Apple-distributed App fails to conform to a warranty that cannot be discla
 | **All PDF – Editor & Converter** (AllPDF) | Editing, merging, converting or re-saving a PDF can change its layout, forms, metadata or digital signatures. Keep the signed original and validate the exported file. If you intend to redact information, check the exported text, images and metadata before sharing it. A PDF with an attached voice note gives the recipient access to the recording. |
 | **Speech AI – Audio to Text** | The app transcribes speech on your device using an installed model. Transcription can omit words, misidentify speakers or reverse meaning. Check quotations and important instructions against the recording. Obtain any permission needed to record, transcribe and disclose another person's speech. Discard an active recording draft separately when clearing saved transcripts. |
 | **Voice Recorder – Notes** (Pocket Music Studio) | Recordings are stored on your device by default. After you install a speech model, you can transcribe offline. Older versions that offer cloud processing, including iOS TestFlight 1.1.1 (8), send audio or text to OpenAI only when you select and confirm the corresponding cloud action. See the [speech privacy notice](/#speech-privacy) for what each action sends. Follow applicable recording and workplace rules, including giving notice and obtaining consent where required. Microphone permission on your device does not establish another person's consent. To remove a cloud backup, delete the recording in the provider account used by that version. |
-| **Zero Player – Offline Music** (Offline Music Player) | You may play files you are entitled to use. Importing a track grants no additional copyright, redistribution or public-performance rights. Keep a copy of original tracks before moving or deleting them. Choose the intended playback device before casting. A DLNA receiver can receive the track and its title. |
+| **Zero Player – Offline Music** (Offline Music Player) | You may play files you are entitled to use. Importing a track grants no additional copyright, redistribution or public-performance rights. Keep a copy of original tracks before moving or deleting them. Choose the intended playback device before casting. A Chromecast, AirPlay or DLNA receiver can receive the track and its title. |
 | **SilentMark – Hidden Watermarks** | A check tests for a keyed watermark supported by the app. A positive result alone cannot establish authorship, ownership, chain of custody or who disclosed a file. Editing or re-encoding can prevent detection. Keep the original, protect the key and corroborate results before making an allegation. An exported JSON receipt can be edited. A readable attribution export can disclose the recipient label you entered. |
 | **Writer Studio – Novel Writing** | You retain your rights in your manuscript. Review collaborator access and the destination before sharing. Enabled cloud sync can propagate edits and deletions. Keep an independent copy before restoring or replacing a project. A reader who has downloaded a reader pack retains a readable copy even if you later revoke project access. |
 
@@ -627,9 +631,9 @@ Consumers retain applicable rights to conformity, updates and remedies, includin
 
 # PRIVACY POLICY
 
-*Version 1.8 — Effective 6 November 2026. The [app notices](#app-privacy), [speech notice](#speech-privacy) and [internal TestFlight notice](#testflight-privacy) supplement this policy and its technical schedule effective 5 December 2026.*
+*Version 1.10 — Effective 9 December 2026. The [app notices](#app-privacy), [speech notice](#speech-privacy) and [internal TestFlight notice](#testflight-privacy) are part of this policy.*
 
-> **SUMMARY: SUPPORTED ANDROID VERSIONS OFFER AN OPTIONAL HAFYCH ACCOUNT THROUGH GOOGLE SIGN-IN AND FIREBASE AUTHENTICATION. THE VERIFIED FIREBASE UID CAN BE USED WITH REVENUECAT FOR ACCOUNT-LINKED ENTITLEMENTS. HAFYCH DOES NOT STORE ORDINARY BOOK CONTENT ON ITS OWN CONTENT SERVER. OPTIONAL CLOUD FEATURES SEND DATA DIRECTLY TO THE SELECTED PROVIDER; ENABLED SYNC CAN CONTINUE AUTOMATICALLY AND COLLABORATION SHARES PROJECT DATA WITH INVITED PARTICIPANTS. ACCOUNT AND DATA DELETION CAN BE REQUESTED BY SUPPORT EMAIL.**
+> **SUMMARY: SUPPORTED VERSIONS OFFER AN OPTIONAL HAFYCH ACCOUNT THROUGH FIREBASE AUTHENTICATION, WITH GOOGLE SIGN-IN OR, IN VOICE RECORDER FOR IPHONE AND IPAD, GOOGLE OR APPLE SIGN-IN. THE VERIFIED FIREBASE UID CAN BE USED WITH REVENUECAT FOR ACCOUNT-LINKED ENTITLEMENTS. HAFYCH DOES NOT STORE ORDINARY BOOK CONTENT ON ITS OWN CONTENT SERVER. OPTIONAL CLOUD FEATURES SEND DATA DIRECTLY TO THE SELECTED PROVIDER; ENABLED SYNC CAN CONTINUE AUTOMATICALLY AND COLLABORATION SHARES PROJECT DATA WITH INVITED PARTICIPANTS. VOICE RECORDER FOR IPHONE AND IPAD CAN DELETE THE ACCOUNT IN THE APP. ACCOUNT AND DATA DELETION CAN ALWAYS BE REQUESTED BY SUPPORT EMAIL.**
 
 ## 1. Controller and Contact
 
@@ -665,7 +669,7 @@ Google, Apple, RevenueCat, Google Drive, Dropbox, a user-selected AI provider, C
 
 ## 3. Current Data Architecture
 
-1. Optional HAFYCH account. In supported Android versions, Google sign-in creates or signs into a Firebase Authentication user in the HAFYCH Accounts project. No separate HAFYCH password is needed. Firebase stores account identity; the verified UID is used with RevenueCat for account-linked entitlements. Availability depends on the App, platform and version; anonymous purchase identifiers may remain in versions or sessions without HAFYCH sign-in.
+1. Optional HAFYCH account. In supported versions, Google sign-in or, in Voice Recorder for iPhone and iPad, Google or Apple sign-in creates or signs into a Firebase Authentication user in the HAFYCH Accounts project. No separate HAFYCH password is needed. Firebase stores account identity; the verified UID is used with RevenueCat for account-linked entitlements. Availability depends on the App, platform and version; anonymous purchase identifiers may remain in versions or sessions without HAFYCH sign-in.
 
 2. No HAFYCH content backend. HAFYCH does not operate a server that stores ordinary User Content.
 
@@ -687,15 +691,17 @@ The absence of a HAFYCH content-storage backend does not mean that no data leave
 
 Depending on the App, local User Content may include files, notes, text, settings, metadata, documents, images, audio, exports, backups, or other material selected by the user. HAFYCH does not receive ordinary local content merely because the App stores or displays it. Local content remains under the control of the device, operating system, user, and any selected storage provider.
 
+When you accept these documents in an App, the App saves the version of the documents and the time of acceptance in its local settings. It uses this record to know whether to ask you again. The App does not send the record to HAFYCH.
+
 ### 4.2 Google Drive, Dropbox, and User-Selected File Providers
 
-When a user enables Google Drive or Dropbox, or chooses a folder or file provider through the operating system, the App and provider may process selected file contents, names, identifiers, folder references, metadata, timestamps, synchronization status, authorization scopes, tokens, and error information necessary for the requested action. Google Drive uses the narrow `drive.file` scope. In All PDF, you can browse Dropbox folders, upload a selected PDF or synchronize a linked document. Studio keeps a local index of Dropbox file metadata so it can show available files and track revisions. A folder exposed by an Apple operating system can be backed by iCloud Drive, but the current Apps have no separate HAFYCH CloudKit content backend. Transfers occur directly between the device and selected provider; HAFYCH has no content server that receives the file.
+When a user enables Google Drive or Dropbox, or chooses a folder or file provider through the operating system, the App and provider may process selected file contents, names, identifiers, folder references, metadata, timestamps, synchronization status, authorization scopes, tokens, and error information necessary for the requested action. Google Drive uses the narrow `drive.file` scope. In All PDF, you can browse Dropbox folders, upload a selected PDF or synchronize a linked document. Studio keeps a local index of Dropbox file metadata so it can show available files and track revisions. If you connect Google Drive in All PDF, choosing **Save to cloud** uploads the result to an `AllPDF` folder that the app creates in your Drive. While Drive is connected, the app shows the account's email address. A folder exposed by an Apple operating system can be backed by iCloud Drive, but the current Apps have no separate HAFYCH CloudKit content backend. Transfers occur directly between the device and selected provider; HAFYCH has no content server that receives the file.
 
 <a id="writer-studio-google-data"></a>
 
 #### 4.2.1 Writer Studio for Android and Google user data
 
-Writer Studio for Android, package `com.writerstudio`, is a local-first writing app. Local writing does not require a HAFYCH account. HAFYCH sign-in and Google Drive connection are optional, separate features. The HAFYCH account flow is described in Section 4.2.5; this section describes the Drive connection. When you connect Google, the app can process the connected account's email address, account identifier, display name, and profile image URL when provided by Google. These identify the connected account and associate the requested cloud operations with it; they are not added to RevenueCat customer attributes.
+Writer Studio for Android, package `com.writerstudio`, is a local-first writing app. Local writing does not require a HAFYCH account. HAFYCH sign-in and Google Drive connection are optional, separate features. The HAFYCH account flow is described in Section 4.2.5; this section describes the Drive connection. When you connect Google, the app can process the connected account's email address, account identifier, display name, and profile image URL when provided by Google. These identify the connected account and associate the requested cloud operations with it; they are not added to RevenueCat customer attributes. Writer Studio for iPhone and iPad offers the same optional Google Drive connection, with the same permission and data described in this section and Section 4.2.3.
 
 The only Drive permission requested is `https://www.googleapis.com/auth/drive.file`. It allows the app to create and manage project files created with the app or otherwise explicitly made available to it within that authorization. Writer Studio does not request unrestricted access to all files in your Drive, Gmail, contacts, or calendar. The app can upload, list, download, restore, and update its project backups and related project files. These files can contain manuscript text, project structure, notes, attachments and other material included in the project, together with file names, identifiers, revisions, modification times, and synchronization information.
 
@@ -709,7 +715,7 @@ Google API data is used to provide the user-facing account, backup, restore, and
 
 #### 4.2.2 Writer Studio for Android and Dropbox collaboration
 
-Dropbox connects only after you choose **Connect Dropbox** and authorize the app in Dropbox. The app processes your Dropbox account identifier, email address, display name, profile image URL when available, and storage quota information to show the connection, associate operations with the right account, attribute changes, and handle storage limits. Collaboration can also process invited participants' email addresses, account identifiers, display names, access roles, membership status, authorship, and activity times.
+Dropbox connects only after you choose **Connect Dropbox** and authorize the app in Dropbox. The app processes your Dropbox account identifier, email address, display name, profile image URL when available, and storage quota information to show the connection, associate operations with the right account, attribute changes, and handle storage limits. Collaboration can also process invited participants' email addresses, account identifiers, display names, access roles, membership status, authorship, and activity times. Writer Studio for iPhone and iPad offers the same Dropbox connection and collaboration, with the same scopes and data described in this section and Section 4.2.3.
 
 Writer Studio uses Dropbox shared folders for project snapshots and collaboration files. Depending on the activity, transferred data can include manuscript edits, node and project identifiers, notes, comments, presence and activity records, project titles, file names, revisions, timestamps, and other project content. Inviting a participant makes the relevant project data available to that participant under the assigned Dropbox permissions. Owners can invite participants, change editor or reader roles, and revoke access. An enabled shared project can synchronize subsequent changes automatically.
 
@@ -737,27 +743,31 @@ On Android, Writer Studio encrypts local project files and their locally stored 
 
 An explicitly exported `.writer-recovery` bundle is encrypted with a separate recovery secret shown during export. It contains the project's state at the time of export and does not update automatically with later edits. To open that encrypted bundle, you need both the file and its matching recovery secret. Keep the secret separately from the file.
 
-Optional key backup encrypts project-vault keys with a user-chosen passphrase before saving recovery envelopes to the available recovery stores, which can include a local recovery file, Google Block Store and Dropbox. Google Block Store is a separate recovery service, not the Google Drive project-backup feature. These envelopes contain keys, not a backup of the manuscript. Restoring them requires an available previously saved envelope and the matching passphrase. Losing the required keys, recovery secret or passphrase can prevent access to the corresponding encrypted data.
+Optional key backup encrypts project-vault keys with a user-chosen passphrase before saving recovery envelopes to the available recovery stores, which can include a local recovery file, Google Block Store and Dropbox. Google Block Store is available only on Android. It is a separate recovery service, not the Google Drive project-backup feature. These envelopes contain keys, not a backup of the manuscript. Restoring them requires an available previously saved envelope and the matching passphrase. Losing the required keys, recovery secret or passphrase can prevent access to the corresponding encrypted data.
 
 <a id="hafych-account-data"></a>
 
-#### 4.2.5 Optional HAFYCH account on Android
+#### 4.2.5 Optional HAFYCH account
 
-In supported Android versions, including the Writer Studio account-enabled release configuration, choosing Google sign-in creates or accesses a user record in the shared HAFYCH Accounts Firebase Authentication project. Google verifies your identity; Firebase stores a UID and account profile information such as your email address and display name. The App receives these values to display the account and associate account-linked features with it. Authentication also processes technical information such as IP address, SDK/user-agent information and Firebase App ID for authentication, security and abuse prevention. The App does not receive your Google password.
+In supported versions, including the Writer Studio for Android account-enabled release configuration, choosing Google sign-in creates or accesses a user record in the shared HAFYCH Accounts Firebase Authentication project. Google verifies your identity; Firebase stores a UID and account profile information such as your email address and display name. The App receives these values to display the account and associate account-linked features with it. Authentication also processes technical information such as IP address, SDK/user-agent information and Firebase App ID for authentication, security and abuse prevention. The App does not receive your Google password.
 
-The verified Firebase UID is passed to RevenueCat as an App User ID to associate supported Premium entitlements with the shared account across participating HAFYCH apps. Google email and display name are not used as the RevenueCat App User ID or set as RevenueCat customer attributes by this account path. Legacy or signed-out sessions may use anonymous RevenueCat IDs. Signing out does not delete the Firebase or RevenueCat records.
+**Voice Recorder for iPhone and iPad.** You can sign in with Google or with Apple. If you choose Apple, the app asks Apple for your name and email address. You can choose to hide your email address, and Apple then supplies a private relay address. Apple can withhold the name and email address after the first sign-in. Apple verifies your identity and Firebase stores the UID and the information Apple supplies. The App does not receive your Apple Account password. An account created with a hidden Apple email address can currently be used only on iPhone and iPad.
 
-The account is shared by participating HAFYCH apps using the same Firebase identity. A request to delete the shared HAFYCH account covers that identity and associated personal data across participating apps, not just Writer Studio. It does not delete the underlying Google account. Use [the deletion page](/account-deletion/) for the manual support process and its consequences. Google Drive and Dropbox connections, files and collaborator copies are separate from this identity service.
+The verified Firebase UID is passed to RevenueCat as an App User ID to associate supported Premium entitlements with the shared account across participating HAFYCH apps. The email address and display name from Google or Apple are not used as the RevenueCat App User ID or set as RevenueCat customer attributes by this account path. If you delete the account in Voice Recorder for iPhone or iPad, the app adds the deletion time to the RevenueCat customer record, so that HAFYCH can find and delete that record. Legacy or signed-out sessions may use anonymous RevenueCat IDs. Signing out does not delete the Firebase or RevenueCat records.
+
+The account is shared by participating HAFYCH apps using the same Firebase identity. A request to delete the shared HAFYCH account covers that identity and associated personal data across participating apps, not just Writer Studio. It does not delete the underlying Google or Apple account. In Voice Recorder for iPhone and iPad you can delete the account in the app. [The deletion page](/account-deletion/) describes both ways and their consequences. Google Drive and Dropbox connections, files and collaborator copies are separate from this identity service.
 
 ### 4.3 RevenueCat Subscription and Entitlement Data
 
 RevenueCat may process an App User ID assigned by its SDK or provided by the App, purchase history, product identifiers, store, subscription status, entitlement status, trial status, renewal, cancellation, expiration, refund and transaction events, receipt or purchase-token information, currency, locale, country or region, App version, platform version, SDK version, and timestamps. HAFYCH may access customer and transaction views in the RevenueCat dashboard for entitlement support, purchase analytics, fraud prevention, and product operation.
 
-Account-enabled Android versions use the verified Firebase UID with RevenueCat after HAFYCH sign-in. Versions or sessions without that sign-in may use automatically generated anonymous RevenueCat App User IDs. The inspected Writer Studio account integration does not set email, phone, display name, advertising identifiers or other RevenueCat customer attributes. It has no HAFYCH subscription webhook; Google Play real-time developer notifications are connected directly to RevenueCat for subscription-state updates. This describes the inspected integration, not every optional SDK capability. Store declarations must reflect each active version.
+Account-enabled versions use the verified Firebase UID with RevenueCat after HAFYCH sign-in. Versions or sessions without that sign-in may use automatically generated anonymous RevenueCat App User IDs. The inspected Writer Studio account integration does not set email, phone, display name, advertising identifiers or other RevenueCat customer attributes. It has no HAFYCH subscription webhook; Google Play real-time developer notifications are connected directly to RevenueCat for subscription-state updates. This describes the inspected integration, not every optional SDK capability. Store declarations must reflect each active version.
 
-### 4.4 Google Play and Future Apple Purchases
+### 4.4 Google Play and App Store Purchases
 
 The relevant app store may process account information, payment information, device and technical data, purchase history, receipts, order identifiers, country or region, tax information, refund status, and fraud or security signals. HAFYCH generally receives only limited product, transaction, entitlement, refund, and status information necessary to supply or support the purchase. HAFYCH does not receive a complete payment-card number or CVV from the app store.
+
+In iPhone and iPad versions that include an App Store purchase, Apple processes the payment, subscription, renewal and refund under its own terms and privacy policy. The App and RevenueCat receive the App Store transaction and subscription information needed to validate the purchase and grant access. HAFYCH does not receive your Apple Account password or payment-card details.
 
 ### 4.5 Support, Privacy, Security, and Legal Communications
 
@@ -803,11 +813,11 @@ The current All PDF tool catalog offers no remote AI action. Remote OCR is disab
 
 #### 4.8.2 Files, backups and sharing by app
 
-**Scan PDF.** Scanning and text recognition use the device. The library stores page images, recognized text, titles and tags locally. The app-lock PIN controls entry to the app. It does not encrypt the library files. If you start a Dropbox backup, Scan PDF encrypts a password-protected `.ddz` archive on the device before uploading it. If you enable scheduled backups, the app keeps the backup password in the operating system’s secure storage and checks for a due backup while the app is open. Disconnecting clears the local connection, stops scheduled backups and attempts to revoke Scan PDF’s Dropbox authorization. You can revoke access in Dropbox’s connected-app settings and delete existing archives in Dropbox.
+**Scan PDF.** Scanning and text recognition use the device. The text-recognition models are included in the app, so recognition downloads nothing. The library stores page images, recognized text, titles and tags locally. The app-lock PIN controls entry to the app. It does not encrypt the library files. If you start a Dropbox backup, Scan PDF encrypts a password-protected `.ddz` archive on the device before uploading it. If you enable scheduled backups, the app keeps the backup password in the operating system’s secure storage and checks for a due backup while the app is open. Disconnecting clears the local connection, stops scheduled backups and attempts to revoke Scan PDF’s Dropbox authorization. You can revoke access in Dropbox’s connected-app settings and delete existing archives in Dropbox.
 
-**All PDF.** Recording a voice note uses the microphone. If you attach it to a PDF, anyone who receives that PDF can extract and listen to the audio. Dropbox Studio keeps a local index that can include names, paths, sizes, revisions and content hashes. Selecting Upload sends the file to Dropbox. Selecting Sync for a linked PDF can upload local changes or download the provider’s copy. When you convert a web address to PDF, the app requests that address from the selected website, which receives ordinary connection information such as your IP address. When you choose a timestamp server for certificate signing, the app sends a cryptographic digest and any credentials you specified for that server. Your private signing key stays on the device.
+**All PDF.** Text recognition runs on the device. The Fast mode and the Cyrillic model are included in the app. The first time you choose the Accurate mode, or a language that only the Accurate mode reads, the app downloads that model from Hugging Face. Hugging Face and its delivery providers receive the file request and ordinary connection data such as your IP address; your documents are not part of that request. Recording a voice note uses the microphone. If you attach it to a PDF, anyone who receives that PDF can extract and listen to the audio. Dropbox Studio keeps a local index that can include names, paths, sizes, revisions and content hashes. Selecting Upload sends the file to Dropbox. Selecting Sync for a linked PDF can upload local changes or download the provider’s copy. When you convert a web address to PDF, the app requests that address from the selected website, which receives ordinary connection information such as your IP address. When you choose a timestamp server for certificate signing, the app sends a cryptographic digest and any credentials you specified for that server. Your private signing key stays on the device.
 
-**Zero Player.** When you choose a DLNA playback device on your local network, the receiver can read the audio stream and track information, including its title. A library backup is a separate export. Its readable settings file can include playlists, favorites, listening history, folder paths and playback preferences. Review it before sharing it.
+**Zero Player.** To find a playback device, the app searches your local network for Chromecast, AirPlay and DLNA devices; the operating system asks for local-network access first. When you choose a device, the app streams the track from your device over that network, and the receiver can read the audio stream and track information, including its title. The receiver and its manufacturer's services handle playback under their own terms. A library backup is a separate export. Its readable settings file can include playlists, favorites, listening history, folder paths and playback preferences. Review it before sharing it.
 
 **SilentMark.** By default the device keeps the latest 20 operations, including the file’s base name, operation, outcome and time. A verification receipt is an editable JSON file containing the file name, SHA-256 digest, UTC verification time and recovered watermark label. The receipt omits the secret key, full file path and media. The optional encrypted attribution ledger can associate the recipient label you enter with an asset, its digest and a time. Choose a readable export when you intend to disclose those details or an encrypted backup when you want the contents to remain protected.
 
@@ -870,7 +880,7 @@ HAFYCH may disclose limited personal data only where necessary and lawful to:
 
 - the website you select for conversion in All PDF or the timestamp service you select for certificate signing, as described in Section 4.8.2;
 
-- GitHub, Hugging Face or Alpha Cephei and their delivery providers for speech-model downloads, and OpenAI for confirmed cloud actions in older Voice Recorder versions as described in Section 4.8.1;
+- GitHub, Hugging Face or Alpha Cephei and their delivery providers for speech-model downloads in Speech AI and Voice Recorder, Hugging Face for the Accurate text-recognition model in All PDF, and OpenAI for confirmed cloud actions in older Voice Recorder versions as described in Section 4.8.1;
 
 - Google or an email provider to receive and respond to support, privacy, security, or legal email;
 
@@ -890,7 +900,7 @@ RevenueCat, Google, Apple, Cloudflare, GitHub, cloud providers, and other Third-
 
 | **Category** | **Typical retention / control** |
 | --- | --- |
-| HAFYCH / Firebase account | Retained while the account is in use until deletion is requested and processed under Section 9.1, subject only to justified, disclosed retention exceptions. |
+| HAFYCH / Firebase account | Retained while the account is in use until you delete it in the app, where available, or until a deletion request is processed under Section 9.1, subject only to justified, disclosed retention exceptions. |
 | Local User Content | Until the user deletes it, clears App data, resets the device, or uninstalls the App; exported and backup copies may remain elsewhere. |
 | Google Drive, Dropbox, or user-selected provider folder | Controlled by the user and provider. Deleting from the App may not delete the provider copy; deletion must also be performed through the provider. |
 | Internal TestFlight reports and feedback | Apple controls availability in TestFlight. HAFYCH uses the information to investigate and retest the reported issue. Separate support correspondence follows the period below. |
@@ -902,13 +912,15 @@ RevenueCat, Google, Apple, Cloudflare, GitHub, cloud providers, and other Third-
 
 ### 9.1 Deletion Requests
 
-Request deletion of your shared HAFYCH account and associated personal data at [the account-deletion page](/account-deletion/) or by emailing [nazariihafych@gmail.com](mailto:nazariihafych@gmail.com?subject=HAFYCH%20account%20deletion). A suggested subject is “HAFYCH account deletion”; no exact subject or special form is required. Name the App and the Google email used for HAFYCH sign-in. You can submit the request without reinstalling the App, signing in, making a purchase or cancelling a subscription. If you no longer control that email, contact support from another address and explain the situation. Never send a password, sign-in code, recovery secret or payment-card details.
+**In the app.** In Voice Recorder for iPhone and iPad, open About, then HAFYCH account & Premium, and choose Delete HAFYCH account. The app asks you to sign in again to confirm. It then deletes the shared Firebase account record and, for an account with Apple sign-in, revokes the Apple authorization. HAFYCH deletes the associated RevenueCat customer record manually afterwards, except specific records that must or may lawfully be retained.
+
+**By request.** Request deletion of your shared HAFYCH account and associated personal data at [the account-deletion page](/account-deletion/) or by emailing [nazariihafych@gmail.com](mailto:nazariihafych@gmail.com?subject=HAFYCH%20account%20deletion). A suggested subject is “HAFYCH account deletion”; no exact subject or special form is required. Name the App and the email used for HAFYCH sign-in. If you hid your email from Apple, give the private relay address. You can submit the request without reinstalling the App, signing in, making a purchase or cancelling a subscription. If you no longer control that email, contact support from another address and explain the situation. Never send a password, sign-in code, recovery secret or payment-card details.
 
 Requests are handled manually by Nazarii Hafych. We verify ownership using only information reasonably necessary to protect the account; we do not delete an account solely on an unverified request. After verification, we delete the shared Firebase account record and request or perform deletion of associated RevenueCat customer records and other personal data we control, except specific records that must or may lawfully be retained. The scope is the shared identity across participating HAFYCH apps. We explain any retained categories, reasons and applicable retention period in our response; routine retention schedules do not override a valid erasure right.
 
 Requests are handled manually without undue delay and within the deadlines required by applicable law. We do not set a single fixed processing period for every request or jurisdiction. We communicate the expected handling time, progress and any legally permitted extension by email, within any mandatory notification deadline. This does not permit indefinite postponement or override statutory response or erasure deadlines. A request does not expire because it remains unresolved, and you do not need to submit it again to preserve it. You may reply to the existing email thread for a status update. If we cannot comply in whole or in part, we explain why and the available complaint rights.
 
-Deletion of a HAFYCH account does not delete your Google account, cancel a Google Play subscription, or delete your local books, exports, Google Drive/Dropbox files or copies held by collaborators. Manage subscription cancellation separately through Google Play; cancellation is not a precondition to requesting account deletion. Deletion can end account-linked access across participating apps. Contact support about any continuing paid entitlement; store refund and cancellation rights remain unaffected. Store records and records retained by providers for their own legal obligations are handled under those providers’ policies.
+Deletion of a HAFYCH account does not delete your Google or Apple account, cancel a Google Play or App Store subscription, or delete your local books, recordings, exports, Google Drive/Dropbox files or copies held by collaborators. Manage subscription cancellation separately through Google Play or the App Store; cancellation is not a precondition to requesting account deletion. Deletion can end account-linked access across participating apps. Contact support about any continuing paid entitlement; store refund and cancellation rights remain unaffected. Store records and records retained by providers for their own legal obligations are handled under those providers’ policies.
 
 You can also request deletion of specific personal data without deleting the entire account. State the scope in your email; we will explain any account or entitlement function that depends on the data. We cannot remotely erase files that remain solely on your device or in user-controlled storage. The [deletion page](/account-deletion/) distinguishes account data from local files, cloud copies and store records.
 
@@ -922,7 +934,7 @@ A person in the European Union may complain to the supervisory authority in the 
 
 ## 11. Children and Age
 
-The Apps are intended only for persons aged 18 or older and are not directed to children. HAFYCH does not ask for a date of birth or operate an account system that independently verifies age. A person under 18 must not use the Apps. If HAFYCH learns that it directly controls personal data submitted by a person under 18 in violation of this Policy, HAFYCH will take reasonable steps to delete or restrict it, subject to legal requirements.
+The Apps are intended only for persons aged 18 or older and are not directed to children. Current App versions ask you to confirm on first use that you are 18 or older. HAFYCH does not ask for a date of birth or operate an account system that independently verifies age. A person under 18 must not use the Apps. If HAFYCH learns that it directly controls personal data submitted by a person under 18 in violation of this Policy, HAFYCH will take reasonable steps to delete or restrict it, subject to legal requirements.
 
 ## 12. Sensitive Data
 
@@ -966,7 +978,7 @@ HAFYCH may update this Policy to reflect an App, provider, law, store requiremen
 
 # CURRENT TECHNICAL AND PRIVACY SCHEDULE
 
-*Version 1.8 — Account disclosures effective 6 November 2026. App data flows and internal TestFlight disclosures updated 5 December 2026.*
+*Version 1.10 — Effective 9 December 2026.*
 
 > **This Schedule is a factual supplement to the Privacy Policy. It does not claim that every HAFYCH App uses every optional feature. A released App’s store declaration and permission prompts must be narrower and exact for that package and version.**
 
@@ -974,13 +986,13 @@ HAFYCH may update this Policy to reflect an App, provider, law, store requiremen
 
 **Provider:** Nazarii Hafych / HAFYCH
 
-**Current confirmed store distribution:** Google Play
+**Store distribution:** Google Play. iPhone and iPad versions are offered through the App Store after Apple approves them.
 
 **Apple beta distribution:** Internal TestFlight testing. A beta invitation provides access to the test build.
 
 **Website:** https://hafych.com/
 
-**User accounts:** Optional shared HAFYCH account through Google sign-in and Firebase Authentication in supported Android versions; no separate HAFYCH password
+**User accounts:** Optional shared HAFYCH account through Firebase Authentication in supported versions; Google sign-in or, in Voice Recorder for iPhone and iPad, Google or Apple sign-in; no separate HAFYCH password
 
 **HAFYCH backend:** None for ordinary User Content
 
@@ -999,33 +1011,36 @@ HAFYCH may update this Policy to reflect an App, provider, law, store requiremen
 | Local App use | User-selected content, settings, local metadata, files depending on App | Device and operating-system storage; HAFYCH does not receive ordinary content | Provide the selected App function | User deletes through App/device; uninstall may not delete exports or backups |
 | Google Drive | Connected account email, identifier and profile when supplied; readable project archives without Writer Studio client-side encryption; names, file identifiers, revisions, timestamps, authorization and sync information | Directly between app/device and Google Drive within `drive.file`; no HAFYCH content server | Writer Studio backup, restore and enabled automatic project safety copies; AllPDF user-confirmed result transfers | User disables sync or disconnects, revokes Google authorization and deletes local/provider copies; see Privacy Policy 4.2.1 and 4.2.3 |
 | Dropbox for All PDF | Selected PDF content, file name, folder path, size, revision, content hash and authorization data | Between the device and Dropbox, with a local index of file metadata | Browse folders, upload a file or synchronize a linked document | User chooses the action and manages cloud copies in Dropbox |
-| Dropbox for Writer Studio Android | Account/profile and quota information; collaborator emails, identifiers and roles; readable project snapshots, manuscript edits, comments, presence/activity and file metadata without Writer Studio client-side encryption; optional passphrase-encrypted key-recovery envelopes | Directly between app/device, Dropbox and authorized participants; Full Dropbox permission with application-selected project/recovery paths; no HAFYCH content server | Shared writing, invitations, role management, ongoing sync and optional key recovery | User disables sync/disconnects, revokes Dropbox authorization, manages membership and deletes files; downloaded copies and provider history can remain; see Privacy Policy 4.2.2 and 4.2.3 |
+| Dropbox for Writer Studio on Android, iPhone and iPad | Account/profile and quota information; collaborator emails, identifiers and roles; readable project snapshots, manuscript edits, comments, presence/activity and file metadata without Writer Studio client-side encryption; optional passphrase-encrypted key-recovery envelopes | Directly between app/device, Dropbox and authorized participants; Full Dropbox permission with application-selected project/recovery paths; no HAFYCH content server | Shared writing, invitations, role management, ongoing sync and optional key recovery | User disables sync/disconnects, revokes Dropbox authorization, manages membership and deletes files; downloaded copies and provider history can remain; see Privacy Policy 4.2.2 and 4.2.3 |
 | User-selected folder / operating-system file provider | Selected file contents, names, identifiers, metadata and sync information where the operating system exposes the folder | Directly through the device and selected provider; an Apple-selected folder may be backed by iCloud Drive; no HAFYCH content server | Open, save, import, export, or sync as selected by the user | User manages the folder and provider through operating-system/provider controls |
 | Speech-model download in Speech AI or Voice Recorder | Requested model file, IP address and ordinary connection data | Model host and delivery providers listed in Section 4.8.1 | Install a model for offline use | User chooses the download. The host controls its request logs. |
+| Text-recognition model download in All PDF | Requested model file, IP address and ordinary connection data | Hugging Face and its delivery providers | Install the Accurate model for on-device recognition | Happens the first time the user chooses the Accurate mode or a language that needs it. The host controls its request logs. See Section 4.8.2. |
+| Casting in Zero Player | Audio stream of the selected track and its title | The Chromecast, AirPlay or DLNA device the user chooses on the local network | Play the track on that device | User chooses the device and can stop casting at any time. |
 | Cloud action in older Voice Recorder versions that offer it | Selected audio for cloud transcription, transcript text for a cloud summary | OpenAI after the user selects and confirms the action | Perform the requested cloud operation | Provider retention applies to submitted material. See Section 4.8.1. |
 | Internal TestFlight | Build, install and session details, device information, crashes and any submitted feedback | Apple and HAFYCH through TestFlight | Investigate and retest beta issues | Apple collects usage and crashes automatically. Feedback and screenshots are optional. See Section 4.7.1. |
-| HAFYCH account / Firebase Authentication | Firebase UID, email and display name; authentication technical data | Firebase Authentication and the App; verified UID to RevenueCat | Optional sign-in, shared account identity, security and account-linked entitlements | Manual support request for shared account and associated data; see Privacy Policy 9.1 and /account-deletion/ |
+| HAFYCH account / Firebase Authentication | Firebase UID, email and display name; authentication technical data | Firebase Authentication and the App; verified UID to RevenueCat | Optional sign-in, shared account identity, security and account-linked entitlements | Deletion in Voice Recorder for iPhone and iPad, or a manual support request for shared account and associated data; see Privacy Policy 9.1 and /account-deletion/ |
 | RevenueCat | Anonymous App User ID or verified Firebase UID; purchase history; product, transaction, subscription, trial, entitlement, refund and status information; app/platform/locale metadata | RevenueCat systems; HAFYCH may view dashboard data | Purchase validation, entitlements, fraud prevention, subscription analytics, support | Request through HAFYCH where record can be identified; provider and store retention may continue |
 | Google Play | Google account and payment data held by Google; product, order, receipt/purchase token, subscription and refund status available to App/providers | Google systems; limited transaction/status data to HAFYCH or RevenueCat | Distribution, payment, tax, subscription, refund, security, entitlement | Managed through Google account and Google Play; mandatory records may remain |
+| App Store | Apple Account and payment data held by Apple; product, transaction, subscription and refund status available to App/providers | Apple systems; limited transaction/status data to HAFYCH or RevenueCat | Distribution, payment, tax, subscription, refund, security, entitlement | Managed through Apple Account settings and Apple support; mandatory records may remain |
 | Support email | Email address, message, attachments, screenshots, App/device/purchase details voluntarily supplied | Google email infrastructure and Nazarii Hafych | Support, privacy, legal, security, billing, and dispute handling | Ordinarily retained up to three years; legal records longer as stated in Policy |
 | Website | IP address, browser/device and request data, timestamps, security logs, cookies or similar provider data | Cloudflare Pages and Cloudflare; GitHub Pages for legacy pages; network providers; HAFYCH does not run a separate web backend | Host and secure the Website | Provider-controlled under Cloudflare or GitHub policies |
 | AI prompt / system clipboard | Selected manuscript text and generated prompt | Device system clipboard; no automatic AI-provider transmission | Let the user copy a prompt for optional use in an external service | User replaces or clears clipboard content and controls any later paste or transmission |
 
 ## 3. RevenueCat Configuration Statement
 
-Account-enabled Android versions, including the inspected Writer Studio configuration, call RevenueCat `logIn` with the verified Firebase UID after HAFYCH sign-in. Anonymous App User IDs may be used before sign-in, after sign-out or in versions without account integration. The inspected account path does not set email, phone, display name, other customer attributes or advertising identifiers. Google Play RTDN is connected directly to RevenueCat; there is no HAFYCH subscription webhook. The `pro` entitlement and configured offerings determine available purchases. This does not assert identical configuration for every HAFYCH app or version.
+Account-enabled versions, including the inspected Writer Studio for Android configuration, call RevenueCat `logIn` with the verified Firebase UID after HAFYCH sign-in. Anonymous App User IDs may be used before sign-in, after sign-out or in versions without account integration. The inspected account path does not set email, phone, display name or advertising identifiers. Voice Recorder for iPhone and iPad sets one customer attribute, `account_deleted_at`, when you delete the account in the app. Google Play RTDN is connected directly to RevenueCat; there is no HAFYCH subscription webhook. The `pro` entitlement and configured offerings determine available purchases. This does not assert identical configuration for every HAFYCH app or version.
 
 Data safety must reflect the actual account-enabled flow: account creation through OAuth; collection of User IDs for account management and functionality, email/display name where used, and purchase history for functionality and subscription analytics. Google/Firebase authentication technical data and other active SDK flows must also be assessed. Service-provider treatment and purposes must match the actual processing; a UID does not by itself imply advertising or third-party sharing.
 
 ## 4. Accounts and Deletion
 
-Supported Android versions expose an optional HAFYCH account. The Writer Studio account settings link to a manual request process on [the account-deletion page](/account-deletion/); the button does not itself immediately delete all provider records. Request deletion by support email under Privacy Policy Section 9.1, covering the shared Firebase identity and associated data across participating apps. A user may also:
+Supported versions offer an optional HAFYCH account. Voice Recorder for iPhone and iPad deletes the account in the app, as described in Privacy Policy Section 9.1. The Writer Studio for Android account settings link to a manual request process on [the account-deletion page](/account-deletion/); the button does not itself immediately delete all provider records. Request deletion by support email under Privacy Policy Section 9.1, covering the shared Firebase identity and associated data across participating apps. A user may also:
 
 - delete local data through App or device controls;
 
 - delete cloud data and revoke provider access through Google Drive, Dropbox, or the selected operating-system file provider;
 
-- manage or cancel subscriptions through Google Play; and
+- manage or cancel subscriptions through Google Play or the App Store; and
 
 - request deletion of the shared HAFYCH account or specific associated data by emailing nazariihafych@gmail.com, with proportionate ownership verification. Cancellation of a store subscription is not required to submit the request.
 
@@ -1034,6 +1049,15 @@ Supported Android versions expose an optional HAFYCH account. The Writer Studio 
 The inspected Writer Studio Android manifest declares microphone access for its user-invoked dictation feature.
 
 On iPhone, iPad, and Android, AllPDF requests camera access when you scan a document and microphone access when you choose to record an audio note. Audio is recorded on your device. If you include the note in a PDF and choose to share or upload that document, the recipient or storage provider can receive the audio with it. AllPDF does not request advertising-ID or broad all-files access.
+
+The other Apps request permissions only for the feature named:
+
+- **Scan PDF:** the camera to scan pages; photos to import images and, on iPhone and iPad, to save exports; Face ID or device biometrics for the optional app lock. Its Android manifest removes microphone access.
+- **SilentMark:** on iPhone and iPad, photo library access to choose photos and videos and to save an export when you choose Save Image. On Android the system file picker supplies the selected files.
+- **Speech AI:** the microphone for live transcription; on Android, a Bluetooth connection so you can use a Bluetooth headset.
+- **Voice Recorder:** the microphone for recording; Bluetooth for external audio devices; on Android, notifications and a foreground service so a recording can continue in the background.
+- **Zero Player:** music files or the media library; local-network access, on Android "nearby Wi-Fi devices" without location, to find Chromecast, AirPlay and DLNA devices; on Android, notifications for playback controls.
+- **Writer Studio:** the microphone and, on iPhone and iPad, speech recognition for dictation, which must run on the device.
 
 Network use depends on the selected feature, including cloud storage, URL conversion, timestamping, sign-in and purchase verification. Each permission must remain limited to the feature the user requests, be explained by the operating system and store documentation, and be rechecked in the final merged release manifest before every publication.
 

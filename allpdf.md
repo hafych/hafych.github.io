@@ -32,9 +32,13 @@ it is canceled through Google Play before renewal.
 
 ## Google Drive and Dropbox
 
-Google Drive and Dropbox are optional, user-initiated integrations. In Dropbox Studio you can browse folders, upload a PDF or synchronize a linked document. The app keeps a local index of names, paths, sizes, revisions and content hashes. Choosing Sync can upload local changes or download the provider’s copy. Cloud files, authorization
+Google Drive and Dropbox are optional, user-initiated integrations. In Dropbox Studio you can browse folders, upload a PDF or synchronize a linked document. The app keeps a local index of names, paths, sizes, revisions and content hashes. Choosing Sync can upload local changes or download the provider’s copy. With Google Drive connected, choosing Save to cloud uploads the result to an `AllPDF` folder that the app creates in your Drive. Cloud files, authorization
 data, and provider records are controlled by the selected provider under its
 terms.
+
+## Text recognition
+
+Text recognition runs on the device. The Fast mode and the Cyrillic model are included in the app. The first time you choose the Accurate mode, or a language that only the Accurate mode reads, the app downloads that model from Hugging Face. Hugging Face receives the file request and your IP address, not your documents.
 
 ## Voice notes, web pages and signing
 
@@ -75,6 +79,6 @@ AllPDF is provided by Nazarii Hafych under the HAFYCH brand.
 - Support, privacy, billing, and legal email:
   [nazariihafych@gmail.com](mailto:nazariihafych@gmail.com)
 - Telephone: +48 571 088 639
-- Website: [https://hafych.github.io/](https://hafych.github.io/)
+- Website: [https://hafych.com/](https://hafych.com/)
 - Full [Terms of Use](/#terms-of-use) and
-  [Privacy Policy](/#privacy-policy), Version 1.8, effective 6 November 2026
+  [Privacy Policy](/#privacy-policy)
